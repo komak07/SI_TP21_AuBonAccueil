@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="entete">
+        <div class="conteneur entete-contenu">
+          <a href="#" class="logo" aria-label="Accueil Au bon accueil">
+            <span>🌿 Au bon accueil</span>
+          </a>
+          <nav class="navigation" aria-label="Navigation principale">
+            <ul>
+              <li><a href="Accueil.html">Accueil</a></li>
+              <li><a href="Carte.html">Le Restaurant</a></li>
+              <li><a href="Chambre_Hote.html" class="actif" aria-current="page">Chambres d'hôtes</a></li>
+              <li><a href="">Produits de la ferme</a></li>
+            </ul>
+          </nav>
+        </div>
+    </header>
+
+    <main class="conteneur">
+    
+        <!-- Section d'introduction -->
+        <section class="introduction">
+          <h1>Notre Table &amp; Nos Menus</h1>
+          <p>Découvrez nos formules du moment, notre sélection de vins et nos horaires de service.</p>
+          <div class="separateur-jaune"></div>
+        </section>
+    
+        <!-- Grille des Menus (reprise de la structure .grille-chambres et .carte-chambre) -->
+        <section class="grille-chambres" aria-label="Les menus du restaurant">
+          
+          <!-- Menu 1 -->
+          <article class="carte-chambre">
+            <div class="carte-corps">
+              <div class="carte-entete">
+                <h2>Menu 1</h2>
+                <span class="tarif">34 € <span>/ pers.</span></span>
+              </div>
+              <ul class="carte-description" style="padding-left: 1.25rem;">
+                <li>Soupe de tomates</li>
+                <li>Entrecôte</li>
+                <li>Tartelette à la framboise</li>
+              </ul>
+            </div>
+          </article>
+    
+          <!-- Menu 2 -->
+          <article class="carte-chambre">
+            <div class="carte-corps">
+              <div class="carte-entete">
+                <h2>Menu 2</h2>
+                <span class="tarif">24 € <span>/ pers.</span></span>
+              </div>
+              <ul class="carte-description" style="padding-left: 1.25rem;">
+                <li>Salade César gourmande</li>
+                <li>Cheesecake</li>
+              </ul>
+            </div>
+          </article>
+    
+          <!-- Menu 3 -->
+          <article class="carte-chambre">
+            <div class="carte-corps">
+              <div class="carte-entete">
+                <h2>Menu 3</h2>
+                <span class="tarif">28 € <span>/ pers.</span></span>
+                  </div>
+              <ul class="carte-description" style="padding-left: 1.25rem;">
+                <li>Salade de betterave</li>
+                <li>Curry aux pois-chiches</li>
+                <li>Salade de fruits</li>
+              </ul>
+            </div>
+          </article>
+    
+        </section>
+    
+        <!-- Carte des Vins (reprise de la structure .section-reservation et .formulaire-grille) -->
+        <section class="section-reservation" style="margin-bottom: 3rem;" aria-label="Carte des vins">
+          <h2>La Carte des Vins</h2>
+          <p class="sous-titre-form">Notre sélection de crus pour accompagner votre repas</p>
+          
+          <div class="formulaire-grille">
+            <div class="groupe-champ">
+                <label>Vins Blancs <span class="tarif">6 € - 8 € <span>/ verre</span></span></label>
+                <ul style="padding-left: 1.25rem;">
+                <li>Pinot Gris</li>
+                <li>Chardonnay</li>
+                <li>Saumur</li>
+              </ul>
+            </div>
+    
+            <div class="groupe-champ">
+                <label>Vins Rouges <span class="tarif">6 € - 9 € <span>/ verre</span></span></label>
+                <ul style="padding-left: 1.25rem;">
+                <li>Pinot Noir</li>
+                <li>Cabernet</li>
+                <li>Rully Volnay Beaune</li>
+              </ul>
+            </div>
+    
+            <div class="groupe-champ champ-pleine-largeur">
+                <label>Vins Mousseux <span class="tarif">7 € - 9 € <span>/ verre</span></span></label>
+                <ul style="padding-left: 1.25rem;">
+                <li>Pétillant de Savoie</li>
+                <li>Crémant du Jura</li>
+                <li>Mousseux de St-Péray</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+    
+        <!-- Horaires d'ouverture -->
+        <section class="section-reservation" aria-label="Horaires d'ouverture">
+          <h2>Horaires d'ouverture</h2>
+          <p class="sous-titre-form">Nous vous accueillons midi et soir</p>
+          
+          <div class="formulaire-grille">
+            <div class="groupe-champ" style="text-align: center;">
+              <label>Service du Midi</label>
+              <p class="tarif" style="display: inline-block; margin: 0 auto;">12h00 - 14h30</p>
+            </div>
+    
+            <div class="groupe-champ" style="text-align: center;">
+              <label>Service du Soir</label>
+              <p class="tarif" style="display: inline-block; margin: 0 auto;">19h00 - 22h30</p>
+            </div>
+          </div>
+        </section>
+    
+      </main>
+
+    <footer class="pied-page" id="contact-footer">
+        <div class="conteneur">
+          <div class="pied-contenu">
+            <div class="pied-colonne">
+              <h3>Au bon accueil</h3>
+              <p>Chemin du Petit Verger</p>
+              <p>72000 Vallée des Prés, France</p>
+            </div>
+            <div class="pied-colonne">
+              <h3>Contact & Accueil</h3>
+              <p>Téléphone : 02 43 00 12 34</p>
+              <a href="mailto:contact@aubonaccueil.fr">contact@aubonaccueil.fr</a>
+              <p>Arrivées à partir de 16h00 — Départs jusqu'à 11h00</p>
+            </div>
+            <div class="pied-colonne">
+              <h3>Navigation</h3>
+              <a href="#">Accueil</a>
+              <a href="#">Le Restaurant</a>
+              <a href="#nos-chambres">Chambres d'hôtes</a>
+              <a href="#">Produits de la ferme</a>
+              <a href="#reservation">Réserver une nuitée</a>
+            </div>
+          </div>
+          <div class="mentions-legales">
+            <p>© 2026 Au bon accueil — Tous droits réservés | Mentions légales & Politique de confidentialité</p>
+          </div>
+        </div>
+      </footer>
+</body>
+</html>
