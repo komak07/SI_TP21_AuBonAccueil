@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chambres d'hôtes - Au bon accueil</title>
+<link href="../style/Chambre_Hote_Style.css" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- EN-TÊTE DU SITE -->
+  <header class="entete">
+    <div class="conteneur entete-contenu">
+      <a href="#" class="logo" aria-label="Accueil Au bon accueil">
+        <span>🌿 Au bon accueil</span>
+      </a>
+      <nav class="navigation" aria-label="Navigation principale">
+        <ul>
+          <li><a href="#">Accueil</a></li>
+          <li><a href="#">Le Restaurant</a></li>
+          <li><a href="#nos-chambres" class="actif" aria-current="page">Chambres d'hôtes</a></li>
+          <li><a href="#">Produits de la ferme</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- CONTENU PRINCIPAL -->
+  <main>
+    <div class="conteneur">
+
+      <!-- SECTION INTRODUCTION -->
+      <section class="introduction" id="nos-chambres">
+        <h1>Nos Chambres d'hôtes</h1>
+        <p>
+          Bienvenue à l'auberge <strong>Au bon accueil</strong>. Nichées au cœur de la campagne verdoyante, 
+          nos quatre chambres d'hôtes allient charme authentique, matériaux naturels et calme absolu. 
+          Chaque nuitée comprend un petit-déjeuner fermier préparé maison avec les produits de notre verger.
+        </p>
+        <div class="separateur-jaune" aria-hidden="true"></div>
+      </section>
+
+      <!-- SECTION VIDÉO ROOM TOUR : LA PLUS BELLE CHAMBRE -->
+      <section class="section-room-tour" aria-labelledby="titre-room-tour">
+        <div class="room-tour-bandeau">
+          <h2 id="titre-room-tour">🎥 Room Tour : La plus belle chambre — Suite Familiale Le Moulin</h2>
+          <span class="badge-room-tour">★ Suite d'exception • 145 € / nuit</span>
+        </div>
+
+        <div class="room-tour-video-conteneur">
+          <video 
+            controls 
+            preload="metadata"
+            poster="suite-le-moulin.jpeg"
+            aria-label="Visite vidéo Room Tour de la Suite Familiale Le Moulin"
+          >
+            <source src="room-tour-moulin.mp4" type="video/mp4">
+            Votre navigateur ne prend pas en charge la lecture vidéo HTML5.
+          </video>
+        </div>
+
+        <div class="room-tour-legende">
+          <p>
+            Découvrez en vidéo notre plus belle chambre, la <strong>Suite Familiale Le Moulin</strong> : 
+            ses poutres apparentes d'époque, son grand lit King Size en lin naturel, son coin salon baigné de lumière et sa vue sur la campagne.
+          </p>
+          <a href="#reservation" class="bouton-reserver">Réserver cette suite</a>
+        </div>
+      </section>
+
+      <!-- GRILLE DES 4 CHAMBRES -->
+      <section class="grille-chambres" aria-label="Liste de nos quatre chambres d'hôtes">
+
+        <!-- CHAMBRE 1 : LA PRAIRIE -->
+        <article class="carte-chambre">
+          <div class="carte-image-conteneur">
+            <img 
+              src="https://images.unsplash.com/photo-1595576508898-0ad5c879a061?auto=format&fit=crop&w=800&q=80" 
+              alt="Chambre La Prairie : décoration rustique chaleureuse avec lit double en bois"
+              onerror="this.src='https://placehold.co/800x500/32a83c/e9f781?text=Chambre+La+Prairie'"
+            >
+            <span class="badge-capacite">👤 2 personnes max</span>
+          </div>
+          <div class="carte-corps">
+            <div class="carte-entete">
+              <h2>La Prairie</h2>
+              <div class="tarif">85 € <span>/ nuit</span></div>
+            </div>
+            <p class="carte-description">
+              Une chambre douce et chaleureuse aux tons naturels, équipée d'un grand lit double en chêne massif, 
+              de linge en lin lavé et d'une salle d'eau privative avec douche à l'italienne. Idéale pour une escapade romantique au calme.
+            </p>
+            <a href="#reservation" class="bouton-reserver">Réserver cette chambre</a>
+          </div>
+        </article>
+
+        <!-- CHAMBRE 2 : LE VERGER -->
+        <article class="carte-chambre">
+          <div class="carte-image-conteneur">
+            <img 
+              src="https://images.unsplash.com/photo-1566665797739-1674de7a421a?auto=format&fit=crop&w=800&q=80" 
+              alt="Chambre Le Verger : chambre lumineuse ouvrant sur les arbres fruitiers"
+              onerror="this.src='https://placehold.co/800x500/32a83c/e9f781?text=Chambre+Le+Verger'"
+            >
+            <span class="badge-capacite">👤 2 personnes max</span>
+          </div>
+          <div class="carte-corps">
+            <div class="carte-entete">
+              <h2>Le Verger</h2>
+              <div class="tarif">95 € <span>/ nuit</span></div>
+            </div>
+            <p class="carte-description">
+              Baignée par la lumière du matin, cette chambre offre une vue dégagée sur nos pommiers et cerisiers centenaires. 
+              Elle dispose d'un lit Queen Size, d'un coin lecture près de la fenêtre et d'un accès direct au jardin.
+            </p>
+            <a href="#reservation" class="bouton-reserver">Réserver cette chambre</a>
+          </div>
+        </article>
+
+        <!-- CHAMBRE 3 : LA FORÊT -->
+        <article class="carte-chambre">
+          <div class="carte-image-conteneur">
+            <img 
+              src="https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?auto=format&fit=crop&w=800&q=80" 
+              alt="Chambre La Forêt : ambiance cocooning avec poutres et boiseries"
+              onerror="this.src='https://placehold.co/800x500/32a83c/e9f781?text=Chambre+La+For%C3%AAt'"
+            >
+            <span class="badge-capacite">👥 3 personnes max</span>
+          </div>
+          <div class="carte-corps">
+            <div class="carte-entete">
+              <h2>La Forêt</h2>
+              <div class="tarif">115 € <span>/ nuit</span></div>
+            </div>
+            <p class="carte-description">
+              Blottie sous les poutres apparentes d'époque, la chambre La Forêt séduit par ses boiseries chaleureuses. 
+              Elle comprend un grand lit double ainsi qu'un lit d'appoint confortable en mezzanine pour accueillir un troisième voyageur.
+            </p>
+            <a href="#reservation" class="bouton-reserver">Réserver cette chambre</a>
+          </div>
+        </article>
+
+        <!-- CHAMBRE 4 : SUITE FAMILIALE LE MOULIN -->
+        <article class="carte-chambre">
+          <div class="carte-image-conteneur">
+            <img 
+              src="suite-le-moulin.jpeg" 
+              alt="Suite Familiale Le Moulin : vaste suite lumineuse avec poutres apparentes, grand lit King Size et coin salon"
+              onerror="this.src='https://placehold.co/800x500/32a83c/e9f781?text=Suite+Le+Moulin'"
+            >
+            <span class="badge-capacite">👨‍👩‍👧‍👦 4 personnes max</span>
+          </div>
+          <div class="carte-corps">
+            <div class="carte-entete">
+              <h2>Suite Familiale Le Moulin</h2>
+              <div class="tarif">145 € <span>/ nuit</span></div>
+            </div>
+            <p class="carte-description">
+              Notre plus vaste hébergement, composé de deux espaces nuit communicants : une chambre parentale avec lit King Size 
+              et un salon-chambre avec deux lits jumeaux, accompagnés d'une grande salle de bain avec baignoire.
+            </p>
+            <a href="#reservation" class="bouton-reserver">Réserver cette chambre</a>
+          </div>
+        </article>
+
+      </section>
+
+      <!-- SECTION FORMULAIRE DE PRÉ-RÉSERVATION -->
+      <section class="section-reservation" id="reservation" aria-labelledby="titre-reservation">
+        <h2 id="titre-reservation">Demande de pré-réservation</h2>
+        <p class="sous-titre-form">
+          Sélectionnez votre chambre et vos dates souhaitées. Nous vous confirmons la disponibilité sous 24 heures.
+        </p>
+
+        <form action="#confirmation-envoi" method="get" class="formulaire-grille">
+          <div class="groupe-champ champ-pleine-largeur">
+            <label for="choix-chambre">Chambre souhaitée *</label>
+            <select id="choix-chambre" name="chambre" required>
+              <option value="">-- Choisissez une chambre --</option>
+              <option value="prairie">La Prairie — 85 € / nuit (2 pers. max)</option>
+              <option value="verger">Le Verger — 95 € / nuit (2 pers. max)</option>
+              <option value="foret">La Forêt — 115 € / nuit (3 pers. max)</option>
+              <option value="moulin">Suite Familiale Le Moulin — 145 € / nuit (4 pers. max)</option>
+            </select>
+          </div>
+
+          <div class="groupe-champ">
+            <label for="date-arrivee">Date d'arrivée *</label>
+            <input type="date" id="date-arrivee" name="arrivee" required>
+          </div>
+
+          <div class="groupe-champ">
+            <label for="date-depart">Date de départ *</label>
+            <input type="date" id="date-depart" name="depart" required>
+          </div>
+
+          <div class="groupe-champ">
+            <label for="nb-personnes">Nombre de personnes *</label>
+            <select id="nb-personnes" name="personnes" required>
+              <option value="1">1 personne</option>
+              <option value="2" selected>2 personnes</option>
+              <option value="3">3 personnes</option>
+              <option value="4">4 personnes</option>
+            </select>
+          </div>
+
+          <div class="groupe-champ">
+            <label for="nom-client">Nom et Prénom *</label>
+            <input type="text" id="nom-client" name="nom" placeholder="Ex. Camille Dupont" required>
+          </div>
+
+          <div class="groupe-champ champ-pleine-largeur">
+            <label for="email-client">Adresse e-mail *</label>
+            <input type="email" id="email-client" name="email" placeholder="camille.dupont@exemple.fr" required>
+          </div>
+
+          <div class="groupe-champ champ-pleine-largeur">
+            <label for="message-client">Précisions (heure d'arrivée, régime alimentaire pour le petit-déjeuner...)</label>
+            <textarea id="message-client" name="message" rows="3" placeholder="Vos demandes particulières..."></textarea>
+          </div>
+
+          <div class="champ-pleine-largeur">
+            <button type="submit" class="bouton-envoyer">Envoyer ma demande de réservation</button>
+          </div>
+        </form>
+
+        <!-- Confirmation purement CSS déclenchée à la soumission -->
+        <div id="confirmation-envoi" class="confirmation-css" role="status">
+          ✓ Votre demande de pré-réservation a bien été prise en compte ! L'équipe d'Au bon accueil vous répondra très rapidement.
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- PIED DE PAGE -->
+  <footer class="pied-page" id="contact-footer">
+    <div class="conteneur">
+      <div class="pied-contenu">
+        <div class="pied-colonne">
+          <h3>Au bon accueil</h3>
+          <p>Chemin du Petit Verger</p>
+          <p>72000 Vallée des Prés, France</p>
+        </div>
+        <div class="pied-colonne">
+          <h3>Contact & Accueil</h3>
+          <p>Téléphone : 02 43 00 12 34</p>
+          <a href="mailto:contact@aubonaccueil.fr">contact@aubonaccueil.fr</a>
+          <p>Arrivées à partir de 16h00 — Départs jusqu'à 11h00</p>
+        </div>
+        <div class="pied-colonne">
+          <h3>Navigation</h3>
+          <a href="#">Accueil</a>
+          <a href="#">Le Restaurant</a>
+          <a href="#nos-chambres">Chambres d'hôtes</a>
+          <a href="#">Produits de la ferme</a>
+          <a href="#reservation">Réserver une nuitée</a>
+        </div>
+      </div>
+      <div class="mentions-legales">
+        <p>© 2026 Au bon accueil — Tous droits réservés | Mentions légales & Politique de confidentialité</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
