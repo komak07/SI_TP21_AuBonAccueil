@@ -1,0 +1,429 @@
+/* ==========================================================================
+    1. VARIABLES ET RÉINITIALISATION (CHARTE GRAPHIQUE STRICTE)
+    ========================================================================== */
+:root {
+    --couleur-vert: #32a83c;     /* Header, footer, titres, boutons principaux */
+    --couleur-jaune: #e9f781;    /* Texte sur vert, badges, accents interactifs */
+    --couleur-fond: #f9faf5;     /* Fond principal blanc cassé */
+    --couleur-texte: #000000;    /* Texte principal sur fond clair */
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth; /* Défilement fluide vers l'ancre #reservation */
+}
+
+
+body {
+      background-color: var(--couleur-fond);
+      color: var(--couleur-texte);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.6;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+}
+
+/*En-tête*/
+.entete {
+    background-color: var(--couleur-vert);
+    color: var(--couleur-jaune);
+    padding: 1.25rem 0;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.entete-contenu {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+}
+
+.logo {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.65rem;
+    font-weight: 700;
+    color: var(--couleur-jaune);
+    text-decoration: none;
+    letter-spacing: 0.5px;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.navigation ul {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+}
+
+.navigation a {
+    color: var(--couleur-jaune);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1.05rem;
+    padding: 0.4rem 0.2rem;
+    border-bottom: 3px solid transparent;
+    transition: border-color 0.25s ease, opacity 0.25s ease;
+}
+
+/* Page active et survol soulignés en jaune #e9f781 */
+.navigation a:hover,
+.navigation a:focus,
+.navigation a.actif {
+    border-bottom-color: var(--couleur-jaune);
+}
+
+
+/* =========================================
+   PRÉSENTATION DE LA FERME-AUBERGE
+   ========================================= */
+
+.resumeSite {
+    width: 90%;
+    max-width: 1200px;
+    margin: 3rem auto;
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 2.5rem;
+    align-items: start;
+}
+
+/* Partie présentation */
+
+.resume-contenu {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.title h1 {
+    color: var(--couleur-vert);
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 2.3rem;
+    margin-bottom: 0.5rem;
+}
+
+.sous-titre {
+    color: #666;
+    font-size: 1.1rem;
+    font-style: italic;
+}
+
+.description {
+    font-size: 1.05rem;
+    text-align: justify;
+}
+
+.description p {
+    margin-bottom: 1rem;
+}
+
+/* Activités */
+
+.activites {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+}
+
+.activite {
+    background-color: white;
+    padding: 1.5rem;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.06);
+    border-top: 4px solid var(--couleur-vert);
+}
+
+.activite h2 {
+    color: var(--couleur-vert);
+    font-size: 1.15rem;
+    margin-bottom: 0.8rem;
+}
+
+.activite p {
+    font-size: 0.95rem;
+}
+
+/* Informations pratiques */
+
+.informations {
+    background-color: white;
+    padding: 1.8rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    border-top: 5px solid var(--couleur-vert);
+}
+
+.informations > h2 {
+    color: var(--couleur-vert);
+    font-family: Georgia, "Times New Roman", serif;
+    margin-bottom: 1.5rem;
+}
+
+.information-item {
+    margin-bottom: 1.5rem;
+}
+
+.information-item h3 {
+    color: var(--couleur-vert);
+    font-size: 1rem;
+    margin-bottom: 0.4rem;
+}
+
+.information-item p,
+.information-item li {
+    font-size: 0.95rem;
+}
+
+.information-item ul {
+    list-style: none;
+}
+
+/* Responsive */
+
+@media screen and (max-width: 900px) {
+
+    .resumeSite {
+        grid-template-columns: 1fr;
+    }
+
+    .activites {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+@media screen and (max-width: 480px) {
+
+    .title h1 {
+        font-size: 1.8rem;
+    }
+
+    .resumeSite {
+        width: 92%;
+        margin: 2rem auto;
+    }
+
+    .informations {
+        padding: 1.2rem;
+    }
+
+}
+
+/* ==========================================
+   CARROUSEL DES MENUS
+   ========================================== */
+
+.menuResume {
+    width: 100%;
+    padding: 3rem 0;
+    background-color: #fff7f7;
+    overflow: hidden;
+}
+
+.menu-carousel {
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+/* Fenêtre du carrousel */
+
+.carousel-viewport {
+    position: relative;
+    height: 390px;
+    overflow: hidden;
+}
+
+/* Piste */
+
+.carousel-track {
+    position: absolute;
+    top: 10px;
+    left: 50%;
+    display: flex;
+    align-items: center;
+    width: max-content;
+    gap: 0;
+    transition: transform 0.6s ease;
+}
+
+/* Cartes */
+
+.menu-card {
+    position: relative;
+    flex: 0 0 290px;
+    height: 320px;
+    margin-right: -25px;
+    padding: 15px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+    background-color: #c3a2a4;
+    border: 2px solid #d5b5d3;
+    border-radius: 25px;
+
+    color: white;
+    opacity: 0.55;
+    transform: scale(0.82);
+
+    transition:
+        transform 0.6s ease,
+        opacity 0.6s ease,
+        box-shadow 0.6s ease;
+
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+/* Carte sélectionnée */
+
+.menu-card.active {
+    opacity: 1;
+    transform: scale(1);
+    z-index: 10;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+}
+
+/* Emplacement image */
+
+.menu-image {
+    width: 100%;
+    height: 145px;
+    flex-shrink: 0;
+    overflow: hidden;
+    border-radius: 12px;
+    background-color: #eee8df;
+}
+
+.menu-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* Contenu de la carte */
+
+.menu-content {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.menu-content h2 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.25rem;
+    margin-bottom: 3px;
+}
+
+.menu-content p {
+    font-size: 0.85rem;
+    line-height: 1.4;
+}
+
+.menu-content strong {
+    color: var(--couleur-jaune);
+}
+
+/* Prix */
+
+.menu-prix {
+    align-self: flex-end;
+    margin-top: 5px;
+    padding: 5px 13px;
+    border-radius: 6px;
+
+    background-color: var(--couleur-vert);
+    color: white;
+
+    font-weight: bold;
+    font-size: 1rem;
+}
+
+/* Navigation */
+
+.carousel-navigation {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 18px;
+    margin-top: 10px;
+}
+
+.carousel-arrow {
+    border: none;
+    background: transparent;
+    color: #999;
+    font-size: 1.5rem;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.carousel-arrow:hover {
+    color: var(--couleur-vert);
+    transform: scale(1.2);
+}
+
+/* Points */
+
+.carousel-dots {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.carousel-dot {
+    width: 9px;
+    height: 9px;
+    border: none;
+    border-radius: 50%;
+    background-color: #c9c9c9;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.carousel-dot.active {
+    background-color: var(--couleur-vert);
+    transform: scale(1.35);
+}
+
+/* Responsive */
+
+@media screen and (max-width: 600px) {
+
+    .carousel-viewport {
+        height: 350px;
+    }
+
+    .menu-card {
+        flex-basis: 260px;
+        height: 300px;
+        padding: 12px;
+    }
+
+    .menu-image {
+        height: 125px;
+    }
+
+    .menu-content h2 {
+        font-size: 1.1rem;
+    }
+
+    .menu-content p {
+        font-size: 0.8rem;
+    }
+
+}
