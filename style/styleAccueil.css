@@ -427,3 +427,457 @@ body {
     }
 
 }
+
+
+/* ==========================================
+   SECTION ÉQUIPE
+   ========================================== */
+
+.equipe {
+    width: 90%;
+    max-width: 1200px;
+    margin: 4rem auto;
+}
+
+/* TITRES */
+
+.equipe-titre {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.equipe-titre h2 {
+    color: var(--couleur-vert);
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 2.3rem;
+    margin-bottom: 0.8rem;
+}
+
+.equipe-titre p {
+    color: #666;
+    font-size: 1.05rem;
+}
+
+/* ÉQUIPE SUR PLACE */
+
+.equipe-sur-place h3,
+.developpeurs h3 {
+    color: var(--couleur-vert);
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.7rem;
+    margin-bottom: 1.5rem;
+}
+
+.equipe-grille {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+}
+
+/* CARTES DU PERSONNEL */
+
+.personne-card {
+    background-color: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.07);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.personne-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.12);
+}
+
+/* PHOTOS DU PERSONNEL */
+
+.personne-photo {
+    width: 100%;
+    height: 230px;
+    overflow: hidden;
+    background-color: #e8eee1;
+}
+
+.personne-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* INFORMATIONS */
+
+.personne-infos {
+    padding: 1.3rem;
+}
+
+.personne-infos h4 {
+    font-size: 1.2rem;
+    color: var(--couleur-texte);
+    margin-bottom: 0.3rem;
+}
+
+.personne-role {
+    display: inline-block;
+    color: var(--couleur-vert);
+    font-weight: 700;
+    font-size: 0.95rem;
+    margin-bottom: 0.8rem;
+}
+
+.personne-infos p {
+    font-size: 0.95rem;
+    color: #555;
+    line-height: 1.6;
+}
+
+/* SÉPARATION */
+
+.equipe-separation {
+    width: 70%;
+    height: 2px;
+    margin: 4rem auto;
+    background-color: var(--couleur-vert);
+    opacity: 0.25;
+}
+
+/* ==========================================
+   DÉVELOPPEURS DU SITE
+   ========================================== */
+
+.developpeurs {
+    text-align: center;
+}
+
+.developpeurs h3 {
+    margin-bottom: 0.8rem;
+}
+
+.developpeurs-description {
+    color: #666;
+    margin-bottom: 2rem;
+}
+
+/* GRILLE DES DÉVELOPPEURS */
+
+.developpeurs-grille {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.5rem;
+}
+
+/* CARTES DÉVELOPPEURS */
+
+.developpeur-card {
+    background-color: white;
+    padding: 1.5rem 1rem;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.07);
+    transition: transform 0.3s ease;
+}
+
+.developpeur-card:hover {
+    transform: translateY(-5px);
+}
+
+/* PHOTOS DÉVELOPPEURS */
+
+.developpeur-photo {
+    width: 120px;
+    height: 120px;
+    margin: 0 auto 1rem;
+    border-radius: 50%;
+    overflow: hidden;
+    background-color: #e8eee1;
+    border: 4px solid var(--couleur-vert);
+}
+
+.developpeur-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* INFORMATIONS DÉVELOPPEURS */
+
+.developpeur-card h4 {
+    font-size: 1.05rem;
+    margin-bottom: 0.4rem;
+}
+
+.developpeur-card span {
+    color: var(--couleur-vert);
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+/* ==========================================
+   RESPONSIVE
+   ========================================== */
+
+@media screen and (max-width: 900px) {
+
+    .equipe-grille {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .developpeurs-grille {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media screen and (max-width: 550px) {
+
+    .equipe {
+        width: 92%;
+        margin: 3rem auto;
+    }
+
+    .equipe-titre h2 {
+        font-size: 1.8rem;
+    }
+
+    .equipe-grille {
+        grid-template-columns: 1fr;
+    }
+
+    .developpeurs-grille {
+        grid-template-columns: 1fr 1fr;
+        gap: 0.8rem;
+    }
+
+    .personne-photo {
+        height: 210px;
+    }
+
+    .developpeur-photo {
+        width: 90px;
+        height: 90px;
+    }
+
+    .developpeur-card {
+        padding: 1rem 0.5rem;
+    }
+
+}
+
+
+/* ==========================================
+   SECTION VALEURS DE L'ENTREPRISE
+   ========================================== */
+
+.valeur {
+    width: 90%;
+    max-width: 1200px;
+    margin: 4rem auto;
+    padding: 3rem 0;
+}
+
+/* TITRE */
+
+.valeur-titre {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.valeur-titre h2 {
+    color: var(--couleur-vert);
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 2.3rem;
+    margin-bottom: 0.8rem;
+}
+
+.valeur-titre p {
+    color: #666;
+    font-size: 1.05rem;
+}
+
+/* GRILLE */
+
+.valeur-grille {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+}
+
+/* CARTES */
+
+.valeur-card {
+    background-color: white;
+    padding: 2rem 1.5rem;
+    border-radius: 15px;
+    text-align: center;
+
+    border-bottom: 4px solid var(--couleur-vert);
+
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+/* EFFET AU SURVOL */
+
+.valeur-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.12);
+}
+
+/* ICÔNES */
+
+.valeur-icone {
+    width: 65px;
+    height: 65px;
+    margin: 0 auto 1.2rem;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-color: var(--couleur-fond);
+    border-radius: 50%;
+
+    font-size: 2rem;
+}
+
+/* TITRES DES CARTES */
+
+.valeur-card h3 {
+    color: var(--couleur-vert);
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.25rem;
+    margin-bottom: 0.8rem;
+}
+
+/* DESCRIPTION */
+
+.valeur-card p {
+    color: #555;
+    font-size: 0.95rem;
+    line-height: 1.7;
+}
+
+/* ==========================================
+   RESPONSIVE
+   ========================================== */
+
+@media screen and (max-width: 900px) {
+
+    .valeur-grille {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media screen and (max-width: 550px) {
+
+    .valeur {
+        width: 92%;
+        margin: 2rem auto;
+    }
+
+    .valeur-titre h2 {
+        font-size: 1.8rem;
+    }
+
+    .valeur-grille {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+
+    .valeur-card {
+        padding: 1.5rem;
+    }
+
+}
+ 
+/* ==========================================
+   PIED DE PAGE
+   ========================================== */
+
+.pied-page {
+    width: 100%;
+    margin-top: auto;
+    padding: 3rem 5% 1.5rem;
+
+    background-color: var(--couleur-vert);
+    color: var(--couleur-jaune);
+}
+
+/* Conteneur principal */
+
+.pied-page > .conteneur {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Les trois colonnes */
+
+.pied-contenu {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+
+    width: 100%;
+    text-align: center;
+    justify-items: center;
+}
+
+/* Chaque colonne */
+
+.pied-colonne {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 0.5rem;
+
+    width: 100%;
+}
+
+.pied-colonne h3 {
+    margin-bottom: 0.8rem;
+    color: var(--couleur-jaune);
+}
+
+.pied-colonne p,
+.pied-colonne a {
+    color: var(--couleur-jaune);
+    text-decoration: none;
+    font-size: 0.95rem;
+}
+
+.pied-colonne a:hover {
+    text-decoration: underline;
+}
+
+/* Mentions légales */
+
+.mentions-legales {
+    width: 100%;
+    margin-top: 2rem;
+    padding-top: 1.5rem;
+
+    border-top: 1px solid rgba(233, 247, 129, 0.4);
+
+    text-align: center;
+}
+
+.mentions-legales p {
+    font-size: 0.85rem;
+    color: var(--couleur-jaune);
+}
+
+/* Responsive */
+
+@media screen and (max-width: 750px) {
+
+    .pied-contenu {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+
+}
