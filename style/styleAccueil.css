@@ -29,6 +29,13 @@ body {
       min-height: 100vh;
 }
 
+/* Conteneur central responsive, utilisé par le header */
+.conteneur {
+    width: 92%;
+    max-width: 1180px;
+    margin: 0 auto;
+}
+
 /*En-tête*/
 .entete {
     background-color: var(--couleur-vert);
