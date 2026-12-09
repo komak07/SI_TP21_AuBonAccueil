@@ -1,0 +1,489 @@
+:root {
+      --couleur-vert: #32a83c;     /* Header, footer, titres, boutons principaux */
+      --couleur-jaune: #e9f781;    /* Texte sur vert, badges, accents interactifs */
+      --couleur-fond: #f9faf5;     /* Fond principal blanc cassé */
+      --couleur-texte: #000000;    /* Texte principal sur fond clair */
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth; /* Défilement fluide vers l'ancre #reservation */
+    }
+
+    body {
+      background-color: var(--couleur-fond);
+      color: var(--couleur-texte);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.6;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    img,
+    video {
+      max-width: 100%;
+      display: block;
+    }
+
+    /* Conteneur central responsive */
+    .conteneur {
+      width: 92%;
+      max-width: 1180px;
+      margin: 0 auto;
+    }
+
+    /* ==========================================================================
+       2. EN-TÊTE ET NAVIGATION (FOND VERT #32a83c, TEXTE JAUNE #e9f781)
+       ========================================================================== */
+    .entete {
+      background-color: var(--couleur-vert);
+      color: var(--couleur-jaune);
+      padding: 1.25rem 0;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .entete-contenu {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    .logo {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.65rem;
+      font-weight: 700;
+      color: var(--couleur-jaune);
+      text-decoration: none;
+      letter-spacing: 0.5px;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .navigation ul {
+      list-style: none;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.5rem;
+    }
+
+    .navigation a {
+      color: var(--couleur-jaune);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 1.05rem;
+      padding: 0.4rem 0.2rem;
+      border-bottom: 3px solid transparent;
+      transition: border-color 0.25s ease, opacity 0.25s ease;
+    }
+
+    /* Page active et survol soulignés en jaune #e9f781 */
+    .navigation a:hover,
+    .navigation a:focus,
+    .navigation a.actif {
+      border-bottom-color: var(--couleur-jaune);
+    }
+
+    /* ==========================================================================
+       3. SECTION D'INTRODUCTION
+       ========================================================================== */
+    main {
+      flex: 1;
+      padding: 2.5rem 0 4rem;
+    }
+
+    .introduction {
+      text-align: center;
+      max-width: 780px;
+      margin: 0 auto 3rem;
+      padding: 1rem 0;
+    }
+
+    .introduction h1 {
+      font-family: Georgia, "Times New Roman", serif;
+      color: var(--couleur-vert);
+      font-size: clamp(2rem, 4vw, 2.75rem);
+      margin-bottom: 1rem;
+      line-height: 1.2;
+    }
+
+    .introduction p {
+      color: var(--couleur-texte);
+      font-size: 1.125rem;
+    }
+
+    .separateur-jaune {
+      width: 90px;
+      height: 5px;
+      background-color: var(--couleur-jaune);
+      border: 1px solid var(--couleur-vert);
+      border-radius: 999px;
+      margin: 1.25rem auto 0;
+    }
+
+    /* ==========================================================================
+       3B. SECTION VIDÉO ROOM TOUR (SUITE FAMILIALE LE MOULIN)
+       ========================================================================== */
+    .section-room-tour {
+      background-color: var(--couleur-fond);
+      border: 3px solid var(--couleur-vert);
+      border-radius: 18px;
+      overflow: hidden;
+      margin-bottom: 3.5rem;
+      box-shadow: 0 8px 24px rgba(50, 168, 60, 0.12);
+    }
+
+    .room-tour-bandeau {
+      background-color: var(--couleur-vert);
+      color: var(--couleur-jaune);
+      padding: 1.1rem 1.75rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .room-tour-bandeau h2 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.45rem;
+      color: var(--couleur-jaune);
+    }
+
+    .badge-room-tour {
+      background-color: var(--couleur-jaune);
+      color: var(--couleur-texte);
+      font-weight: 700;
+      font-size: 0.9rem;
+      padding: 0.35rem 0.9rem;
+      border-radius: 999px;
+    }
+
+    .room-tour-video-conteneur {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      max-height: 540px;
+      background-color: var(--couleur-texte);
+      border-bottom: 2px solid var(--couleur-vert);
+    }
+
+    .room-tour-video-conteneur video {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .room-tour-legende {
+      padding: 1.25rem 1.75rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    .room-tour-legende p {
+      color: var(--couleur-texte);
+      max-width: 720px;
+      font-size: 1rem;
+    }
+
+    /* ==========================================================================
+       4. GRILLE DES 4 CHAMBRES D'HÔTES (CSS GRID RESPONSIVE)
+       ========================================================================== */
+    .grille-chambres {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 2rem;
+      margin-bottom: 4.5rem;
+    }
+
+    /* Pour les grands écrans, affichage en 2 colonnes équilibrées pour 4 cartes */
+    @media (min-width: 900px) {
+      .grille-chambres {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    .carte-chambre {
+      background-color: var(--couleur-fond);
+      border: 2px solid var(--couleur-vert);
+      border-radius: 16px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 6px 18px rgba(50, 168, 60, 0.08);
+      transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+    }
+
+    .carte-chambre:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 12px 24px rgba(50, 168, 60, 0.16);
+      outline: 3px solid var(--couleur-jaune);
+    }
+
+    .carte-image-conteneur {
+      position: relative;
+      height: 250px;
+      overflow: hidden;
+      border-bottom: 2px solid var(--couleur-vert);
+    }
+
+    .carte-image-conteneur img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.4s ease;
+    }
+
+    .carte-chambre:hover .carte-image-conteneur img {
+      transform: scale(1.04);
+    }
+
+    /* Badge capacité sur l'image */
+    .badge-capacite {
+      position: absolute;
+      top: 1rem;
+      right: 1rem;
+      background-color: var(--couleur-jaune);
+      color: var(--couleur-texte);
+      border: 2px solid var(--couleur-vert);
+      font-weight: 700;
+      font-size: 0.9rem;
+      padding: 0.35rem 0.85rem;
+      border-radius: 999px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
+    }
+
+    .carte-corps {
+      padding: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+
+    .carte-entete {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: 0.85rem;
+    }
+
+    .carte-entete h2 {
+      font-family: Georgia, "Times New Roman", serif;
+      color: var(--couleur-vert);
+      font-size: 1.5rem;
+    }
+
+    .tarif {
+      background-color: var(--couleur-jaune);
+      color: var(--couleur-texte);
+      border: 1px solid var(--couleur-vert);
+      font-weight: 800;
+      font-size: 1.15rem;
+      padding: 0.25rem 0.75rem;
+      border-radius: 8px;
+    }
+
+    .tarif span {
+      font-weight: 400;
+      font-size: 0.9rem;
+    }
+
+    .carte-description {
+      color: var(--couleur-texte);
+      margin-bottom: 1.5rem;
+      flex: 1;
+    }
+
+    /* Bouton principal d'action */
+    .bouton-reserver {
+      display: inline-block;
+      text-align: center;
+      background-color: var(--couleur-vert);
+      color: var(--couleur-jaune);
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 1.05rem;
+      padding: 0.85rem 1.5rem;
+      border-radius: 10px;
+      border: 2px solid var(--couleur-vert);
+      transition: background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease;
+    }
+
+    .bouton-reserver:hover,
+    .bouton-reserver:focus {
+      background-color: var(--couleur-jaune);
+      color: var(--couleur-texte);
+      border-color: var(--couleur-vert);
+    }
+
+    /* ==========================================================================
+       5. SECTION FORMULAIRE DE PRÉ-RÉSERVATION (#reservation)
+       ========================================================================== */
+    .section-reservation {
+      background-color: var(--couleur-fond);
+      border: 3px solid var(--couleur-vert);
+      border-radius: 18px;
+      padding: 2.25rem;
+      max-width: 820px;
+      margin: 0 auto;
+      box-shadow: 0 8px 24px rgba(50, 168, 60, 0.1);
+    }
+
+    .section-reservation h2 {
+      font-family: Georgia, "Times New Roman", serif;
+      color: var(--couleur-vert);
+      font-size: 1.9rem;
+      text-align: center;
+      margin-bottom: 0.5rem;
+    }
+
+    .section-reservation .sous-titre-form {
+      text-align: center;
+      color: var(--couleur-texte);
+      margin-bottom: 2rem;
+    }
+
+    .formulaire-grille {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.25rem;
+    }
+
+    @media (min-width: 640px) {
+      .formulaire-grille {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .champ-pleine-largeur {
+        grid-column: 1 / -1;
+      }
+    }
+
+    .groupe-champ {
+      display: flex;
+      flex-direction: column;
+      gap: 0.4rem;
+    }
+
+    .groupe-champ label {
+      font-weight: 700;
+      color: var(--couleur-texte);
+      font-size: 0.95rem;
+    }
+
+    .groupe-champ input,
+    .groupe-champ select,
+    .groupe-champ textarea {
+      background-color: var(--couleur-fond);
+      color: var(--couleur-texte);
+      border: 2px solid var(--couleur-vert);
+      border-radius: 8px;
+      padding: 0.75rem 0.9rem;
+      font-size: 1rem;
+      font-family: inherit;
+      transition: outline 0.2s ease, background-color 0.2s ease;
+    }
+
+    .groupe-champ input:focus,
+    .groupe-champ select:focus,
+    .groupe-champ textarea:focus {
+      outline: 3px solid var(--couleur-jaune);
+      border-color: var(--couleur-vert);
+    }
+
+    .bouton-envoyer {
+      background-color: var(--couleur-vert);
+      color: var(--couleur-jaune);
+      border: 2px solid var(--couleur-vert);
+      border-radius: 10px;
+      padding: 1rem 2rem;
+      font-size: 1.1rem;
+      font-weight: 700;
+      cursor: pointer;
+      width: 100%;
+      margin-top: 0.5rem;
+      transition: background-color 0.25s ease, color 0.25s ease;
+    }
+
+    .bouton-envoyer:hover,
+    .bouton-envoyer:focus {
+      background-color: var(--couleur-jaune);
+      color: var(--couleur-texte);
+    }
+
+    /* Message de confirmation purement CSS via la pseudo-classe :target */
+    .confirmation-css {
+      display: none;
+      margin-top: 1.5rem;
+      padding: 1rem 1.25rem;
+      background-color: var(--couleur-jaune);
+      color: var(--couleur-texte);
+      border: 2px solid var(--couleur-vert);
+      border-radius: 10px;
+      font-weight: 600;
+      text-align: center;
+    }
+
+    #confirmation-envoi:target {
+      display: block;
+    }
+
+    /* ==========================================================================
+       6. PIED DE PAGE (FOND VERT #32a83c, TEXTE JAUNE #e9f781)
+       ========================================================================== */
+    .pied-page {
+      background-color: var(--couleur-vert);
+      color: var(--couleur-jaune);
+      padding: 2.5rem 0 1.5rem;
+      margin-top: auto;
+    }
+
+    .pied-contenu {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 2rem;
+      padding-bottom: 1.75rem;
+      border-bottom: 1px solid rgba(233, 247, 129, 0.35);
+    }
+
+    .pied-colonne h3 {
+      font-family: Georgia, "Times New Roman", serif;
+      color: var(--couleur-jaune);
+      font-size: 1.25rem;
+      margin-bottom: 0.75rem;
+    }
+
+    .pied-colonne p,
+    .pied-colonne a {
+      color: var(--couleur-jaune);
+      text-decoration: none;
+      font-size: 0.95rem;
+      margin-bottom: 0.4rem;
+      display: block;
+    }
+
+    .pied-colonne a:hover {
+      text-decoration: underline;
+    }
+
+    .mentions-legales {
+      text-align: center;
+      padding-top: 1.25rem;
+      font-size: 0.88rem;
+      color: var(--couleur-jaune);
+    }
