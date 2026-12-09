@@ -1,0 +1,39 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: system-ui, -apple-system, sans-serif;
+}
+
+.site-header {
+    background-color: #d8f3dc; /* Vert pâle */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+}
+
+.site-title {
+    font-weight: 700;
+    font-size: 1.4rem;
+    color: #1b4332;
+}
+
+.site-nav {
+    display: flex;
+    gap: 20px;
+}
+
+.site-nav a {
+    text-decoration: none;
+    font-weight: 400;
+    font-size: 0.95rem;
+    color: #2d6a4f;
+}
+
+.site-nav a:hover {
+    text-decoration: underline;
+}
