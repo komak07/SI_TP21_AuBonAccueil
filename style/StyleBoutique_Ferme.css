@@ -1,0 +1,173 @@
+:root {
+    --couleur-vert: #32a83c;     /* Header, footer, titres, boutons principaux */
+    --couleur-jaune: #e9f781;    /* Texte sur vert, badges, accents interactifs */
+    --couleur-fond: #f9faf5;     /* Fond principal blanc cassé */
+    --couleur-texte: #000000;    /* Texte principal sur fond clair */
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: system-ui, -apple-system, sans-serif;
+    line-height: 1.6;
+    color: var(--couleur-texte);
+    background-color: var(--couleur-fond);
+}
+
+.conteneur {
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+/* Header */
+.entete {
+    background-color: var(--couleur-vert);
+    color: var(--couleur-jaune);
+    padding: 1.25rem 0;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.entete-contenu {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+}
+
+.logo {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.65rem;
+    font-weight: 700;
+    color: var(--couleur-jaune);
+    text-decoration: none;
+    letter-spacing: 0.5px;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.navigation ul {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+}
+
+.navigation a {
+    color: var(--couleur-jaune);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1.05rem;
+    padding: 0.4rem 0.2rem;
+    border-bottom: 3px solid transparent;
+    transition: border-color 0.25s ease, opacity 0.25s ease;
+}
+
+.navigation a:hover,
+.navigation a:focus,
+.navigation a.actif {
+    border-bottom-color: var(--couleur-jaune);
+}
+
+/* Zone boutique */
+.boutique-main {
+    max-width: 1140px;
+    margin: 40px auto;
+    padding: 0 24px;
+}
+
+.boutique-intro {
+    margin-bottom: 32px;
+}
+
+.boutique-intro h1 {
+    font-size: 1.9rem;
+    color: #1b4332;
+    margin-bottom: 10px;
+}
+
+.boutique-intro p {
+    color: #334155;
+}
+
+/* Grille de cartes */
+.grid-card {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 24px;
+}
+
+.card {
+    background-color: #ffffff;
+    border: 1px solid #dce8de;
+    border-radius: 10px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.04);
+}
+
+.card-visuel {
+    height: 140px;
+    background-color: #eef7ef;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 3rem;
+}
+
+.card-corps {
+    padding: 18px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.card-corps h2 {
+    font-size: 1.1rem;
+    color: #1b4332;
+    margin-bottom: 8px;
+}
+
+.card-desc {
+    font-size: 0.92rem;
+    color: #475569;
+    margin-bottom: 18px;
+    flex: 1;
+}
+
+.card-bas {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding-top: 12px;
+    border-top: 1px solid #edf2ed;
+}
+
+.prix {
+    font-weight: 700;
+    font-size: 1.1rem;
+    color: #1b4332;
+}
+
+.btn-achat {
+    background-color: var(--couleur-vert);
+    color: var(--couleur-jaune);
+    border: none;
+    border-radius: 6px;
+    padding: 9px 16px;
+    font-weight: 700;
+    font-size: 0.92rem;
+    cursor: not-allowed;
+    opacity: 0.75;
+}

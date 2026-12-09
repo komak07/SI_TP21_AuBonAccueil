@@ -3,21 +3,79 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mon Site</title>
+    <title>Produits de la Ferme - Au Bon Accueil</title>
     <link rel="stylesheet" href="../style/StylePProduit_Ferme.css">
 </head>
 <body>
-
-    <header class="site-header">
-        <div class="site-title">Mon Titre</div>
-        <nav class="site-nav">
-            <a href="#">page1</a>
-            <a href="#">page2</a>
-            <a href="#">page3</a>
-            <a href="#">page4</a>
-            <a href="#">page5</a>
-        </nav>
+    <header class="entete">
+        <div class="conteneur entete-contenu">
+            <a href="#" class="logo" aria-label="Accueil Au bon accueil">
+                <span>🌿 Au bon accueil</span>
+            </a>
+            <nav class="navigation" aria-label="Navigation principale">
+                <ul>
+                    <li><a href="#">Accueil</a></li>
+                    <li><a href="#">Le Restaurant</a></li>
+                    <li><a href="#">Chambres d'hôtes</a></li>
+                    <li><a href="../views/PProduit_Ferme.html" class="actif" aria-current="page">Produits de la ferme</a></li>
+                </ul>
+            </nav>
+        </div>
     </header>
+
+    <main class="page-content">
+
+        <section class="concept-section">
+            <h1>Le concept : une agriculture d'altitude à taille humaine</h1>
+            <p>
+                Nichée au cœur des Alpes, la ferme <strong>Au Bon Accueil</strong> pratique une agriculture de montagne raisonnée, attentive aux saisons courtes et aux reliefs escarpés. Nos parcelles cultivées en terrasses et nos pâturages d'altitude suivent le rythme naturel des sommets : des étés lumineux favorables aux cultures rustiques et aux plantes aromatiques, suivis d'hivers rigoureux où la terre se repose et où les réserves préparées à l'automne prennent tout leur sens.
+            </p>
+            <p>Notre démarche repose sur trois piliers :</p>
+            <ul>
+                <li><strong>Le circuit court absolu :</strong> ce que nous cultivons et élevons nourrit d'abord la table de l'auberge et les paniers de notre boutique, sans intermédiaires superflus.</li>
+                <li><strong>Le respect du terroir alpin :</strong> sélection de variétés adaptées à l'altitude, préservation des prairies naturelles et gestion économe de l'eau de fonte.</li>
+                <li><strong>La transparence de la parcelle à l'assiette :</strong> chaque produit vendu reflète le travail quotidien de l'équipe, de la graine ou de l'élevage jusqu'à la préparation finale.</li>
+            </ul>
+        </section>
+
+        <section class="catalogue-section">
+            <h2>Ce que vous pourrez acheter à la ferme et en ligne</h2>
+            <p>
+                Que vous passiez par la boutique physique ou par la vente en ligne, le catalogue s'organise autour de nos productions de saison et de notre transformation maison :
+            </p>
+
+            <article class="famille-produits">
+                <h3>1. Légumes et fruits d'altitude</h3>
+                <ul>
+                    <li><strong>Légumes racines et de garde :</strong> pommes de terre de montagne à chair ferme, carottes tardives, betteraves, oignons jaunes et courges d'automne, récoltés à maturité.</li>
+                    <li><strong>Légumes d'été et aromates :</strong> tomates anciennes cultivées sous abri, courgettes, haricots verts, herbes fraîches (thym serpolet, romarin, ciboulette) et pousses de saison.</li>
+                    <li><strong>Fruits et petits fruits :</strong> pommes et poires de vergers d'altitude, framboises, myrtilles et groseilles, proposés frais en saison puis transformés en confitures artisanales, compotes et nectars.</li>
+                </ul>
+            </article>
+
+            <article class="famille-produits">
+                <h3>2. Viandes de la ferme et charcuterie montagnarde</h3>
+                <ul>
+                    <li><strong>Viande bovine et ovine :</strong> colis de viande issus de notre élevage élevé à l'herbe et au foin local, découpés et conditionnés avec soin (pièces à griller, morceaux à mijoter, steaks hachés sur commande).</li>
+                    <li><strong>Spécialités fermières et charcuterie :</strong> saucissons secs d'altitude, terrines maison, pâtés de campagne et viandes fumées au bois de hêtre ou de sapin, élaborés selon des recettes traditionnelles.</li>
+                </ul>
+            </article>
+
+            <article class="famille-produits">
+                <h3>3. Produits d'épicerie et douceurs du terroir</h3>
+                <ul>
+                    <li><strong>Produits laitiers et fromagers (selon production) :</strong> tommes d'alpage affinées en cave, fromages frais et beurres de baratte.</li>
+                    <li><strong>Bocaux et conserves de l'auberge :</strong> soupes de légumes de montagne, ratatouilles, sauces tomates aux herbes et miels de fleurs d'altitude.</li>
+                    <li><strong>Coffrets découverte :</strong> paniers garnis combinant légumes secs ou conserves, charcuterie et douceurs sucrées pour rapporter un morceau des Alpes chez soi.</li>
+                </ul>
+            </article>
+        </section>
+
+        <div class="bas-de-page-action">
+            <a href="Boutique_En_Ligne.html" class="btn-boutique">Boutique en ligne</a>
+        </div>
+
+    </main>
 
 </body>
 </html>

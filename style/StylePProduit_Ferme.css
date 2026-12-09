@@ -1,3 +1,10 @@
+:root {
+    --couleur-vert: #32a83c;     /* Header, footer, titres, boutons principaux */
+    --couleur-jaune: #e9f781;    /* Texte sur vert, badges, accents interactifs */
+    --couleur-fond: #f9faf5;     /* Fond principal blanc cassé */
+    --couleur-texte: #000000;    /* Texte principal sur fond clair */
+}
+
 * {
     margin: 0;
     padding: 0;
@@ -6,34 +13,143 @@
 
 body {
     font-family: system-ui, -apple-system, sans-serif;
+    line-height: 1.6;
+    color: var(--couleur-texte);
+    background-color: var(--couleur-fond);
 }
 
-.site-header {
-    background-color: #d8f3dc; /* Vert pâle */
+.conteneur {
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+/* Header */
+.entete {
+    background-color: var(--couleur-vert);
+    color: var(--couleur-jaune);
+    padding: 1.25rem 0;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.entete-contenu {
     display: flex;
+    flex-wrap: wrap;
     justify-content: space-between;
     align-items: center;
-    padding: 15px 30px;
+    gap: 1rem;
 }
 
-.site-title {
+.logo {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.65rem;
     font-weight: 700;
-    font-size: 1.4rem;
-    color: #1b4332;
-}
-
-.site-nav {
-    display: flex;
-    gap: 20px;
-}
-
-.site-nav a {
+    color: var(--couleur-jaune);
     text-decoration: none;
-    font-weight: 400;
-    font-size: 0.95rem;
-    color: #2d6a4f;
+    letter-spacing: 0.5px;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
 }
 
-.site-nav a:hover {
-    text-decoration: underline;
+.navigation ul {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+}
+
+.navigation a {
+    color: var(--couleur-jaune);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1.05rem;
+    padding: 0.4rem 0.2rem;
+    border-bottom: 3px solid transparent;
+    transition: border-color 0.25s ease, opacity 0.25s ease;
+}
+
+/* Page active et survol soulignés en jaune #e9f781 */
+.navigation a:hover,
+.navigation a:focus,
+.navigation a.actif {
+    border-bottom-color: var(--couleur-jaune);
+}
+
+/* Contenu principal */
+.page-content {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 0 24px;
+}
+
+.concept-section {
+    margin-bottom: 40px;
+    padding-bottom: 32px;
+    border-bottom: 1px solid #d8f3dc;
+}
+
+h1 {
+    font-size: 1.8rem;
+    color: #1b4332;
+    margin-bottom: 16px;
+}
+
+h2 {
+    font-size: 1.45rem;
+    color: #1b4332;
+    margin-bottom: 12px;
+}
+
+h3 {
+    font-size: 1.15rem;
+    color: #2d6a4f;
+    margin-bottom: 10px;
+}
+
+p {
+    margin-bottom: 14px;
+}
+
+ul {
+    padding-left: 22px;
+    margin-bottom: 14px;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+.famille-produits {
+    margin-top: 24px;
+    padding: 18px 20px;
+    background-color: #f6fbf7;
+    border-left: 4px solid #74c69d;
+    border-radius: 4px;
+}
+
+/* Bouton bas de page */
+.bas-de-page-action {
+    margin-top: 40px;
+    text-align: center;
+}
+
+.btn-boutique {
+    display: inline-block;
+    background-color: var(--couleur-vert);
+    color: var(--couleur-jaune);
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 1.05rem;
+    padding: 14px 28px;
+    border-radius: 8px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn-boutique:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(50, 168, 60, 0.25);
 }
