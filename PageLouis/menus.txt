@@ -1,0 +1,13 @@
+menue 1 :
+    - Soupe de tomates
+    - entrecôte
+    - tartelette à la framboise
+
+menue 2 :
+    - salade ceasar gourmande
+    - cheesecake
+
+menue 3 :
+    - salade de beterave
+    - curry aux poix-chiches
+    - salade de fruits
