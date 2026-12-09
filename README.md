@@ -1,6 +1,6 @@
 # SI_TP21_AuBonAccueil
 
 ## Couleurs :
-- #32a83c
-- #e9f781
-- #f9faf5
+- #32a83c      Vert
+- #e9f781      Jaune
+- #f9faf5      Blanc
