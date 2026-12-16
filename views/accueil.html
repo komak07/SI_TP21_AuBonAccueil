@@ -2,67 +2,94 @@
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="../style/styleAccueil.css">
-    <link rel="stylesheet" href="../style/styleBoutonAvis.css">
-    <title>Au Bon Accueil</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="../style/styleAccueil.css">
+  <link rel="stylesheet" href="../style/styleBoutonAvis.css">
+  <title>Au Bon Accueil</title>
 </head>
 <script src="../js/carousel.js" defer></script>
 
 <body>
-    <!-- EN-TÊTE DU SITE -->
-    <header class="entete">
-        <div class="conteneur entete-contenu">
-            <a href="#" class="logo" aria-label="Accueil Au bon accueil">
-                <span>🌿 Au bon accueil</span>
-            </a>
-            <nav class="navigation" aria-label="Navigation principale">
-                <ul>
-                    <li><a href="accueil.html" class="actif" aria-current="page">Accueil</a></li>
-                    <li><a href="Carte.html">Le Restaurant</a></li>
-                    <li><a href="Chambre_Hote_Code.html">Chambres d'hôtes</a></li>
-                    <li><a href="PProduit_Ferme.html">Produits de la ferme</a></li>
-                    <button type="button" id="btn-translate-toggle" onclick="toggleLanguage()">
-                        Anglais
-                    </button>
-                </ul>
-            </nav>
+  <!-- EN-TÊTE DU SITE -->
+  <header class="entete">
+    <div class="conteneur entete-contenu">
+      <a href="#" class="logo" aria-label="Accueil Au bon accueil">
+        <span>🌿 Au bon accueil</span>
+      </a>
+      <nav class="navigation" aria-label="Navigation principale">
+        <ul>
+          <li><a href="accueil.html" class="actif" aria-current="page">Accueil</a></li>
+          <li><a href="Carte.html">Le Restaurant</a></li>
+          <li><a href="Chambre_Hote_Code.html">Chambres d'hôtes</a></li>
+          <li><a href="PProduit_Ferme.html">Produits de la ferme</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="resumeSite">
+    <!-- Présentation de la ferme-auberge -->
+    <div class="resume-contenu">
+
+      <div class="title">
+        <h1>Bienvenue à la ferme-auberge Au Bon Accueil</h1>
+        <p class="sous-titre">Découvrez notre établissement et nos activités</p>
+      </div>
+
+      <div class="description">
+        <p>
+          Nous sommes des fermiers qui vivent de leurs produits bio et de leur
+          restaurants mais vous savez l'agriculture ça ne rapporte pas trop...
+        </p>
+
+        <p>
+          Pour y remédier, nous avons décider de fusionner le social et notre
+          savoir faire et le mettre à votre profit en vous offrant un endroit
+          où dormir pour la nuit voir pour des vacances !
+        </p>
+
+        <p>
+          Originaires du Mans situé dans la Sarthe, vous pourrez aussi
+          découvrir la culture de notre région !
+        </p>
+      </div>
+      <div class="apercu-avis-zone">
+        <div class="preview-avis">
+          <!-- Introduction compacte -->
+          <div class="preview-intro">
+            <div class="preview-intro-entete">
+              <span class="preview-label">Avis voyageurs &amp; boutique</span>
+              <span class="preview-note">★★★★★ <strong>4,9/5</strong> <span>(6 avis)</span></span>
+            </div>
+            <p class="preview-resume">
+              Ce que nos hôtes et clients retiennent de nos chambres, de la ferme et de nos paniers du terroir.
+            </p>
+          </div>
+
+          <!-- Avis compact représentatif -->
+          <article class="preview-carte">
+            <div class="preview-carte-haut">
+              <span class="preview-badge">🏡 Chambre &amp; Boutique</span>
+              <span class="preview-etoiles" aria-label="5 étoiles sur 5">★★★★★</span>
+            </div>
+            <p class="preview-citation">
+              « Un séjour reposant au calme de la ferme, un petit-déjeuner aux œufs frais et un panier de légumes et fromages qui a régalé toute la semaine. »
+            </p>
+            <div class="preview-auteur">
+              <span class="preview-avatar">CL</span>
+              <span class="preview-auteur-nom">Claire &amp; Lucas</span>
+              <span class="preview-auteur-lieu">• Séjour en octobre</span>
+            </div>
+          </article>
         </div>
-    </header>
 
-    <section class="resumeSite">
-        <!-- Présentation de la ferme-auberge -->
-        <div class="resume-contenu">
-
-            <div class="title">
-                <h1>Bienvenue à la ferme-auberge Au Bon Accueil</h1>
-                <p class="sous-titre">Découvrez notre établissement et nos activités</p>
-            </div>
-
-            <div class="description">
-                <p>
-                    Nous sommes des fermiers qui vivent de leurs produits bio et de leur
-                    restaurants mais vous savez l'agriculture ça ne rapporte pas trop...
-                </p>
-
-                <p>
-                    Pour y remédier, nous avons décider de fusionner le social et notre
-                    savoir faire et le mettre à votre profit en vous offrant un endroit
-                    où dormir pour la nuit voir pour des vacances !
-                </p>
-
-                <p>
-                    Originaires du Mans situé dans la Sarthe, vous pourrez aussi
-                    découvrir la culture de notre région !
-                </p>
-            </div>
-            <div class="avis">
-                <a href="avis.html" class="avisbutton">Partager mon avis</a>
-            </div>
+        <a href="avis.html" class="avisbutton">Voire tous les avis</a>
+      </div>
 
 
-        </div>
+
+    </div>
 
         <!-- Informations pratiques -->
         <aside class="informations">
@@ -104,16 +131,73 @@
 
     </section>
 
-    <section class="equipe">
 
-        <!-- TITRE PRINCIPAL -->
-        <div class="equipe-titre">
-            <h2>Notre équipe</h2>
-            <p>
-                Derrière Au Bon Accueil, des personnes passionnées
-                qui vous accueillent et font vivre notre établissement.
-            </p>
-        </div>
+  <section class="menuResume">
+
+    <div class="menu-carousel" id="menuCarousel">
+
+      <div class="carousel-viewport">
+        <div class="carousel-track">
+
+          <!-- MENU 1 -->
+          <article class="menu-card">
+            <div class="menu-image">
+              <img src="../assets/menu1.png" alt="Menu traditionnel">
+            </div>
+
+            <div class="menu-content">
+              <h2>Menu traditionnel</h2>
+              <p><strong>Entrée :</strong> Salade de saison</p>
+              <p><strong>Plat :</strong> Poulet fermier</p>
+              <p><strong>Dessert :</strong> Tarte maison</p>
+              <span class="menu-prix">24 €</span>
+            </div>
+          </article>
+
+          <!-- MENU 2 -->
+          <article class="menu-card">
+            <div class="menu-image">
+              <img src="../assets/menu2.png" alt="Menu gourmand">
+            </div>
+
+            <div class="menu-content">
+              <h2>Menu gourmand</h2>
+              <p><strong>Entrée :</strong> Terrine maison</p>
+              <p><strong>Plat :</strong> Bœuf mijoté</p>
+              <p><strong>Dessert :</strong> Fondant au chocolat</p>
+              <span class="menu-prix">29 €</span>
+            </div>
+          </article>
+
+          <!-- MENU 3 -->
+          <article class="menu-card">
+            <div class="menu-image">
+              <img src="../assets/menu3.png" alt="Menu du terroir">
+            </div>
+
+            <div class="menu-content">
+              <h2>Menu du terroir</h2>
+              <p><strong>Entrée :</strong> Velouté de légumes</p>
+              <p><strong>Plat :</strong> Pièce de viande locale</p>
+              <p><strong>Dessert :</strong> Dessert du jour</p>
+              <span class="menu-prix">26 €</span>
+            </div>
+          </article>
+
+          <!-- MENU 4 -->
+          <article class="menu-card">
+            <div class="menu-image">
+              <img src="../assets/menu4.png" alt="Menu découverte">
+            </div>
+
+            <div class="menu-content">
+              <h2>Menu découverte</h2>
+              <p><strong>Entrée :</strong> Œufs cocotte</p>
+              <p><strong>Plat :</strong> Plat régional</p>
+              <p><strong>Dessert :</strong> Crème dessert maison</p>
+              <span class="menu-prix">22 €</span>
+            </div>
+          </article>
 
         <!-- ÉQUIPE DE LA FERME-AUBERGE -->
         <div class="equipe-sur-place">
@@ -171,25 +255,32 @@
                     </div>
                 </article>
 
+            <div class="menu-content">
+              <h2>Menu enfant</h2>
+              <p><strong>Entrée :</strong> Crudités</p>
+              <p><strong>Plat :</strong> Poulet et accompagnement</p>
+              <p><strong>Dessert :</strong> Glace</p>
+              <span class="menu-prix">12 €</span>
             </div>
+          </article>
+
         </div>
+      </div>
 
+      <!-- NAVIGATION -->
+      <div class="carousel-navigation">
 
-        <!-- SÉPARATION -->
-        <div class="equipe-separation"></div>
+        <button class="carousel-arrow prev" type="button" aria-label="Menu précédent">
+          &#8592;
+        </button>
 
-
-        <!-- DÉVELOPPEURS DU SITE -->
-        <div class="developpeurs">
-
-            <h3>Les développeurs du site</h3>
-
-            <p class="developpeurs-description">
-                Derrière ce site se trouve une équipe de quatre développeurs
-                qui ont travaillé ensemble à sa conception et à sa réalisation.
-            </p>
-
-            <div class="developpeurs-grille">
+        <div class="carousel-dots">
+          <button class="carousel-dot" aria-label="Menu 1"></button>
+          <button class="carousel-dot" aria-label="Menu 2"></button>
+          <button class="carousel-dot active" aria-label="Menu 3"></button>
+          <button class="carousel-dot" aria-label="Menu 4"></button>
+          <button class="carousel-dot" aria-label="Menu 5"></button>
+        </div>
 
                 <!-- DÉVELOPPEUR 1 -->
                 <article class="developpeur-card">
@@ -227,12 +318,20 @@
                     <span>Développeur</span>
                 </article>
 
-            </div>
 
-        </div>
+  <section class="equipe">
 
-    </section>
+    <!-- TITRE PRINCIPAL -->
+    <div class="equipe-titre">
+      <h2>Notre équipe</h2>
+      <p>
+        Derrière Au Bon Accueil, des personnes passionnées
+        qui vous accueillent et font vivre notre établissement.
+      </p>
+    </div>
 
+    <!-- ÉQUIPE DE LA FERME-AUBERGE -->
+    <div class="equipe-sur-place">
 
     <section class="valeur">
 
