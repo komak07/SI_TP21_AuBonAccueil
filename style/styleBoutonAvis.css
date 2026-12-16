@@ -1,0 +1,24 @@
+.avisbutton {
+  display: inline-block;
+  text-align: center;
+  background-color: var(--couleur-jaune);
+  color: var(--couleur-texte);
+  text-decoration: none;
+  font-family: inherit;
+  font-weight: 700;
+  font-size: 1rem;
+  line-height: 1.4;
+  padding: 0.8rem 1.35rem;
+  border-radius: 10px;
+  border: 2px solid var(--couleur-jaune);
+  cursor: pointer;
+  transition: background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease;
+}
+
+.avisbutton:hover,
+.avisbutton:focus-visible {
+  background-color: var(--couleur-vert);
+  color: var(--couleur-jaune);
+  border-color: var(--couleur-jaune);
+  outline: none;
+}
