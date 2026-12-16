@@ -1,0 +1,243 @@
+/* ==========================================================================
+   STYLES SPÉCIFIQUES À LA PAGE DES AVIS (StyleAvis.css)
+   S'appuie sur les variables et bases de style.css
+   ========================================================================== */
+
+/* Badge récapitulatif de la note globale dans l'introduction */
+.note-globale {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.6rem;
+  background-color: var(--couleur-jaune);
+  color: var(--couleur-texte);
+  border: 2px solid var(--couleur-vert);
+  border-radius: 999px;
+  padding: 0.5rem 1.25rem;
+  margin-top: 1.5rem;
+  box-shadow: 0 4px 12px rgba(50, 168, 60, 0.12);
+}
+
+.note-globale .etoiles {
+  color: var(--couleur-vert);
+  font-size: 1.2rem;
+  letter-spacing: 2px;
+}
+
+.note-globale .score {
+  font-weight: 800;
+  font-size: 1.05rem;
+}
+
+.note-globale .total-avis {
+  font-size: 0.9rem;
+  opacity: 0.85;
+}
+
+/* ==========================================================================
+   GRILLE DES AVIS (Responsive : 1 colonne mobile, 2 tablette, 3 bureau)
+   ========================================================================== */
+.grille-avis {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+  margin-bottom: 3rem;
+}
+
+/* Carte individuelle d'avis */
+.carte-avis {
+  background-color: var(--couleur-fond);
+  border: 2px solid var(--couleur-vert);
+  border-radius: 16px;
+  padding: 1.75rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-shadow: 0 6px 18px rgba(50, 168, 60, 0.08);
+  transition: transform 0.25s ease, box-shadow 0.25s ease, outline 0.2s ease;
+}
+
+.carte-avis:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 24px rgba(50, 168, 60, 0.16);
+  outline: 3px solid var(--couleur-jaune);
+}
+
+/* Haut de la carte : Badge catégorie + Étoiles */
+.avis-entete {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.badge-categorie {
+  background-color: var(--couleur-jaune);
+  color: var(--couleur-texte);
+  border: 1.5px solid var(--couleur-vert);
+  font-weight: 700;
+  font-size: 0.82rem;
+  padding: 0.25rem 0.75rem;
+  border-radius: 999px;
+}
+
+/* Variante légère pour différencier visuellement les catégories */
+.badge-categorie.boutique {
+  background-color: #ffffff;
+  color: var(--couleur-vert);
+}
+
+.avis-etoiles {
+  color: var(--couleur-vert);
+  font-size: 1.05rem;
+  letter-spacing: 2px;
+  font-weight: bold;
+}
+
+/* Contenu textuel de l'avis */
+.avis-titre {
+  font-family: Georgia, "Times New Roman", serif;
+  color: var(--couleur-vert);
+  font-size: 1.25rem;
+  line-height: 1.3;
+  margin-bottom: 0.75rem;
+}
+
+.avis-texte {
+  color: var(--couleur-texte);
+  font-size: 0.98rem;
+  line-height: 1.65;
+  margin-bottom: 1.5rem;
+}
+
+/* Pied de la carte : Avatar + Nom + Détails séjour */
+.avis-auteur {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  padding-top: 1rem;
+  border-top: 1.5px solid rgba(50, 168, 60, 0.25);
+}
+
+.avatar-initiales {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background-color: var(--couleur-vert);
+  color: var(--couleur-jaune);
+  border: 2px solid var(--couleur-vert);
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: 700;
+  font-size: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.auteur-infos {
+  display: flex;
+  flex-direction: column;
+}
+
+.auteur-nom {
+  font-weight: 700;
+  font-size: 0.98rem;
+  color: var(--couleur-texte);
+}
+
+.auteur-meta {
+  font-size: 0.85rem;
+  color: #3a4a3c; /* Vert très sombre adouci pour la hiérarchie visuelle */
+}
+
+/* ==========================================================================
+   CARTE D'APPEL À L'ACTION (6e carte assortie au header/footer)
+   ========================================================================== */
+.carte-avis-cta {
+  background-color: var(--couleur-vert);
+  color: var(--couleur-jaune);
+  border: 2px solid var(--couleur-vert);
+  border-radius: 16px;
+  padding: 1.75rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-shadow: 0 8px 22px rgba(50, 168, 60, 0.18);
+}
+
+.carte-avis-cta .badge-cta {
+  align-self: flex-start;
+  background-color: rgba(233, 247, 129, 0.18);
+  color: var(--couleur-jaune);
+  border: 1px solid var(--couleur-jaune);
+  font-size: 0.82rem;
+  font-weight: 700;
+  padding: 0.25rem 0.75rem;
+  border-radius: 999px;
+  margin-bottom: 1rem;
+}
+
+.carte-avis-cta h2 {
+  font-family: Georgia, "Times New Roman", serif;
+  color: var(--couleur-jaune);
+  font-size: 1.55rem;
+  line-height: 1.25;
+  margin-bottom: 0.75rem;
+}
+
+.carte-avis-cta p {
+  color: var(--couleur-fond);
+  font-size: 0.96rem;
+  line-height: 1.6;
+  margin-bottom: 1.5rem;
+}
+
+.cta-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+/* Bouton jaune sur fond vert (inversé par rapport à .bouton-reserver) */
+.bouton-jaune {
+  display: block;
+  text-align: center;
+  background-color: var(--couleur-jaune);
+  color: var(--couleur-texte);
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 1rem;
+  padding: 0.8rem 1.25rem;
+  border-radius: 10px;
+  border: 2px solid var(--couleur-jaune);
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+.bouton-jaune:hover,
+.bouton-jaune:focus {
+  background-color: var(--couleur-vert);
+  color: var(--couleur-jaune);
+}
+
+.bouton-contour-jaune {
+  display: block;
+  text-align: center;
+  background-color: transparent;
+  color: var(--couleur-jaune);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.95rem;
+  padding: 0.75rem 1.25rem;
+  border-radius: 10px;
+  border: 2px solid var(--couleur-jaune);
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+.bouton-contour-jaune:hover,
+.bouton-contour-jaune:focus {
+  background-color: var(--couleur-jaune);
+  color: var(--couleur-texte);
+}
