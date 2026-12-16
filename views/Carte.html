@@ -1,11 +1,13 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Document</title>
+  <title>Le Restaurant - Au Bon Accueil</title>
   <link rel="stylesheet" href="../style/style.css">
+  <link rel="stylesheet" href="../style/styleCarousel.css">
+  <script src="../js/carousel.js" defer></script>
 </head>
 
 <body>
@@ -29,13 +31,125 @@
   </header>
 
   <main class="conteneur">
-
     <!-- Section d'introduction -->
     <section class="introduction">
       <h1>Notre Table &amp; Nos Menus</h1>
       <p>Découvrez nos formules du moment, notre sélection de vins et nos horaires de service.</p>
       <div class="separateur-jaune"></div>
     </section>
+
+  <section class="menuResume" aria-label="Menus du restaurant">
+    <div class="menu-carousel" id="menuCarousel">
+
+        <div class="carousel-viewport">
+            <div class="carousel-track">
+
+                <!-- MENU 1 -->
+                <article class="menu-card">
+                    <div class="menu-image">
+                        <img src="../assets/menu1.png" alt="Menu traditionnel">
+                    </div>
+
+                    <div class="menu-content">
+                        <h2>Menu traditionnel</h2>
+                        <p><strong>Entrée :</strong> Salade de saison</p>
+                        <p><strong>Plat :</strong> Poulet fermier</p>
+                        <p><strong>Dessert :</strong> Tarte maison</p>
+                        <span class="menu-prix">24 €</span>
+                    </div>
+                </article>
+
+                <!-- MENU 2 -->
+                <article class="menu-card">
+                    <div class="menu-image">
+                        <img src="../assets/menu2.png" alt="Menu gourmand">
+                    </div>
+
+                    <div class="menu-content">
+                        <h2>Menu gourmand</h2>
+                        <p><strong>Entrée :</strong> Terrine maison</p>
+                        <p><strong>Plat :</strong> Bœuf mijoté</p>
+                        <p><strong>Dessert :</strong> Fondant au chocolat</p>
+                        <span class="menu-prix">29 €</span>
+                    </div>
+                </article>
+
+                <!-- MENU 3 -->
+                <article class="menu-card">
+                    <div class="menu-image">
+                        <img src="../assets/menu3.png" alt="Menu du terroir">
+                    </div>
+
+                    <div class="menu-content">
+                        <h2>Menu du terroir</h2>
+                        <p><strong>Entrée :</strong> Velouté de légumes</p>
+                        <p><strong>Plat :</strong> Pièce de viande locale</p>
+                        <p><strong>Dessert :</strong> Dessert du jour</p>
+                        <span class="menu-prix">26 €</span>
+                    </div>
+                </article>
+
+                <!-- MENU 4 -->
+                <article class="menu-card">
+                    <div class="menu-image">
+                        <img src="../assets/menu4.png" alt="Menu découverte">
+                    </div>
+
+                    <div class="menu-content">
+                        <h2>Menu découverte</h2>
+                        <p><strong>Entrée :</strong> Œufs cocotte</p>
+                        <p><strong>Plat :</strong> Plat régional</p>
+                        <p><strong>Dessert :</strong> Crème dessert maison</p>
+                        <span class="menu-prix">22 €</span>
+                    </div>
+                </article>
+
+                <!-- MENU 5 -->
+                <article class="menu-card">
+                    <div class="menu-image">
+                        <img src="../assets/menu5.png" alt="Menu enfant">
+                    </div>
+
+                    <div class="menu-content">
+                        <h2>Menu enfant</h2>
+                        <p><strong>Entrée :</strong> Crudités</p>
+                        <p><strong>Plat :</strong> Poulet et accompagnement</p>
+                        <p><strong>Dessert :</strong> Glace</p>
+                        <span class="menu-prix">12 €</span>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+
+        <!-- NAVIGATION -->
+        <div class="carousel-navigation">
+
+            <button class="carousel-arrow prev"
+                    type="button"
+                    aria-label="Menu précédent">
+                &#8592;
+            </button>
+
+            <div class="carousel-dots">
+                <button class="carousel-dot" aria-label="Menu 1"></button>
+                <button class="carousel-dot" aria-label="Menu 2"></button>
+                <button class="carousel-dot active" aria-label="Menu 3"></button>
+                <button class="carousel-dot" aria-label="Menu 4"></button>
+                <button class="carousel-dot" aria-label="Menu 5"></button>
+            </div>
+
+            <button class="carousel-arrow next"
+                    type="button"
+                    aria-label="Menu suivant">
+                &#8594;
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
 
     <!-- Grille des Menus (reprise de la structure .grille-chambres et .carte-chambre) -->
     <section class="grille-chambres" aria-label="Les menus du restaurant">
