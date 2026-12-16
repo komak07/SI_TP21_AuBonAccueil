@@ -29,6 +29,17 @@ body {
       min-height: 100vh;
 }
 
+button{
+  color: var(--couleur-jaune);
+  background: none;
+  border-color: var(--couleur-jaune);
+  border-radius: 5px;
+  padding-left: 5px;
+  padding-right: 5px;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-size: larger;
+}
+
 /* Conteneur central responsive, utilisé par le header */
 .conteneur {
     width: 92%;

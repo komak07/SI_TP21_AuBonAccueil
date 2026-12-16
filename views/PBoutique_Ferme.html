@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="fr">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,6 +8,7 @@
     <link rel="stylesheet" href="../style/StyleBoutique_Ferme.css">
     <link rel="stylesheet" href="../style/style.css">
 </head>
+
 <body>
     <header class="entete">
         <div class="conteneur entete-contenu">
@@ -19,6 +21,9 @@
                     <li><a href="Carte.html">Le Restaurant</a></li>
                     <li><a href="Chambre_Hote_Code.html">Chambres d'hôtes</a></li>
                     <li><a href="PProduit_Ferme.html" class="actif" aria-current="page">Produits de la ferme</a></li>
+                    <button type="button" id="btn-translate-toggle" onclick="toggleLanguage()">
+                        Anglais
+                    </button>
                 </ul>
             </nav>
         </div>
@@ -28,7 +33,8 @@
         <section class="boutique-intro">
             <h1>Boutique en ligne</h1>
             <p>
-                Retrouvez nos productions d'altitude, conserves maison et spécialités montagnardes disponibles en retrait à la ferme ou en commande.
+                Retrouvez nos productions d'altitude, conserves maison et spécialités montagnardes disponibles en
+                retrait à la ferme ou en commande.
             </p>
         </section>
 
@@ -156,33 +162,36 @@
     </main>
 
     <!-- PIED DE PAGE -->
-  <footer class="pied-page" id="contact-footer">
-    <div class="conteneur">
-      <div class="pied-contenu">
-        <div class="pied-colonne">
-          <h3>Au bon accueil</h3>
-          <p>Chemin du Petit Verger</p>
-          <p>72000 Vallée des Prés, France</p>
+    <footer class="pied-page" id="contact-footer">
+        <div class="conteneur">
+            <div class="pied-contenu">
+                <div class="pied-colonne">
+                    <h3>Au bon accueil</h3>
+                    <p>Chemin du Petit Verger</p>
+                    <p>72000 Vallée des Prés, France</p>
+                </div>
+                <div class="pied-colonne">
+                    <h3>Contact & Accueil</h3>
+                    <p>Téléphone : 02 43 00 12 34</p>
+                    <a href="mailto:contact@aubonaccueil.fr">contact@aubonaccueil.fr</a>
+                    <p>Arrivées à partir de 16h00 — Départs jusqu'à 11h00</p>
+                </div>
+                <div class="pied-colonne">
+                    <h3>Navigation</h3>
+                    <a href="#">Accueil</a>
+                    <a href="#">Le Restaurant</a>
+                    <a href="#nos-chambres">Chambres d'hôtes</a>
+                    <a href="#">Produits de la ferme</a>
+                    <a href="#reservation">Réserver une nuitée</a>
+                </div>
+            </div>
+            <div class="mentions-legales">
+                <p>© 2026 Au bon accueil — Tous droits réservés | Mentions légales & Politique de confidentialité</p>
+            </div>
         </div>
-        <div class="pied-colonne">
-          <h3>Contact & Accueil</h3>
-          <p>Téléphone : 02 43 00 12 34</p>
-          <a href="mailto:contact@aubonaccueil.fr">contact@aubonaccueil.fr</a>
-          <p>Arrivées à partir de 16h00 — Départs jusqu'à 11h00</p>
-        </div>
-        <div class="pied-colonne">
-          <h3>Navigation</h3>
-          <a href="#">Accueil</a>
-          <a href="#">Le Restaurant</a>
-          <a href="#nos-chambres">Chambres d'hôtes</a>
-          <a href="#">Produits de la ferme</a>
-          <a href="#reservation">Réserver une nuitée</a>
-        </div>
-      </div>
-      <div class="mentions-legales">
-        <p>© 2026 Au bon accueil — Tous droits réservés | Mentions légales & Politique de confidentialité</p>
-      </div>
-    </div>
-  </footer>
+    </footer>
+
+    <script src="../js/translate.js"></script>
 </body>
+
 </html>
