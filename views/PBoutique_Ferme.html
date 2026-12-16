@@ -10,188 +10,220 @@
 </head>
 
 <body>
-    <header class="entete">
-        <div class="conteneur entete-contenu">
-            <a href="#" class="logo" aria-label="Accueil Au bon accueil">
-                <span>🌿 Au bon accueil</span>
-            </a>
-            <nav class="navigation" aria-label="Navigation principale">
-                <ul>
-                    <li><a href="accueil.html">Accueil</a></li>
-                    <li><a href="Carte.html">Le Restaurant</a></li>
-                    <li><a href="Chambre_Hote_Code.html">Chambres d'hôtes</a></li>
-                    <li><a href="PProduit_Ferme.html" class="actif" aria-current="page">Produits de la ferme</a></li>
-                    <button type="button" id="btn-translate-toggle" onclick="toggleLanguage()">
-                        Anglais
-                    </button>
-                </ul>
-            </nav>
-        </div>
-    </header>
+<header class="entete">
+    <div class="conteneur entete-contenu">
+        <a href="#" class="logo" aria-label="Accueil Au bon accueil">
+            <span>🌿 Au bon accueil</span>
+        </a>
+        <nav class="navigation" aria-label="Navigation principale">
+            <ul>
+                <li><a href="accueil.html">Accueil</a></li>
+                <li><a href="Carte.html">Le Restaurant</a></li>
+                <li><a href="Chambre_Hote_Code.html">Chambres d'hôtes</a></li>
+                <li><a href="PProduit_Ferme.html" class="actif" aria-current="page">Produits de la ferme</a></li>
+                <button type="button" id="btn-translate-toggle" onclick="toggleLanguage()">
+                    Anglais
+                </button>
+            </ul>
+        </nav>
+    </div>
+</header>
 
-    <main class="boutique-main">
-        <section class="boutique-intro">
-            <h1>Boutique en ligne</h1>
-            <p>
-                Retrouvez nos productions d'altitude, conserves maison et spécialités montagnardes disponibles en
-                retrait à la ferme ou en commande.
-            </p>
-        </section>
+<main class="boutique-main">
+    <section class="boutique-intro">
+        <h1>Boutique en ligne</h1>
+        <p>
+            Retrouvez nos productions d'altitude, conserves maison et spécialités montagnardes disponibles en
+            retrait à la ferme ou en commande.
+        </p>
+    </section>
 
-        <section class="grid-card" aria-label="Catalogue des produits">
-            <article class="card">
-                <div class="card-visuel">🥔</div>
-                <div class="card-corps">
-                    <h2>Pommes de terre d'altitude (2,5 kg)</h2>
-                    <p class="card-desc">Variété à chair ferme cultivée en terrasse à 1 150 m d'altitude.</p>
-                    <div class="card-bas">
-                        <span class="prix">6,50 €</span>
-                        <button type="button" class="btn-achat" disabled>Acheter</button>
-                    </div>
-                </div>
-            </article>
-
-            <article class="card">
-                <div class="card-visuel">🥕</div>
-                <div class="card-corps">
-                    <h2>Botte de carottes tardives (1 kg)</h2>
-                    <p class="card-desc">Récoltées à la main, sucrées et croquantes, idéales crues ou rôties.</p>
-                    <div class="card-bas">
-                        <span class="prix">3,80 €</span>
-                        <button type="button" class="btn-achat" disabled>Acheter</button>
-                    </div>
-                </div>
-            </article>
-
-            <article class="card">
-                <div class="card-visuel">🫐</div>
-                <div class="card-corps">
-                    <h2>Confiture de myrtilles sauvages (320 g)</h2>
-                    <p class="card-desc">Cuisson douce au chaudron avec peu de sucre, recette de l'auberge.</p>
-                    <div class="card-bas">
-                        <span class="prix">7,20 €</span>
-                        <button type="button" class="btn-achat" disabled>Acheter</button>
-                    </div>
-                </div>
-            </article>
-
-            <article class="card">
-                <div class="card-visuel">🥩</div>
-                <div class="card-corps">
-                    <h2>Colis découverte bœuf des Alpes (3 kg)</h2>
-                    <p class="card-desc">Assortiment de pièces à griller et à mijoter issu de notre élevage.</p>
-                    <div class="card-bas">
-                        <span class="prix">48,00 €</span>
-                        <button type="button" class="btn-achat" disabled>Acheter</button>
-                    </div>
-                </div>
-            </article>
-
-            <article class="card">
-                <div class="card-visuel">🌭</div>
-                <div class="card-corps">
-                    <h2>Saucisson sec des sommets</h2>
-                    <p class="card-desc">Affiné en séchoir ventilé naturel, aromatisé au poivre et aux herbes.</p>
-                    <div class="card-bas">
-                        <span class="prix">8,90 €</span>
-                        <button type="button" class="btn-achat" disabled>Acheter</button>
-                    </div>
-                </div>
-            </article>
-
-            <article class="card">
-                <div class="card-visuel">🫙</div>
-                <div class="card-corps">
-                    <h2>Terrine de campagne aux herbes (180 g)</h2>
-                    <p class="card-desc">Préparée artisanalement avec de la viande de la ferme et du thym serpolet.</p>
-                    <div class="card-bas">
-                        <span class="prix">5,90 €</span>
-                        <button type="button" class="btn-achat" disabled>Acheter</button>
-                    </div>
-                </div>
-            </article>
-
-            <article class="card">
-                <div class="card-visuel">🧀</div>
-                <div class="card-corps">
-                    <h2>Tomme d'alpage affinée (env. 500 g)</h2>
-                    <p class="card-desc">Pâte pressée non cuite affinée 3 mois sur planches d'épicéa.</p>
-                    <div class="card-bas">
-                        <span class="prix">11,40 €</span>
-                        <button type="button" class="btn-achat" disabled>Acheter</button>
-                    </div>
-                </div>
-            </article>
-
-            <article class="card">
-                <div class="card-visuel">🍯</div>
-                <div class="card-corps">
-                    <h2>Miel de fleurs de montagne (250 g)</h2>
-                    <p class="card-desc">Récolte d'été aux notes florales et légèrement boisées.</p>
-                    <div class="card-bas">
-                        <span class="prix">8,50 €</span>
-                        <button type="button" class="btn-achat" disabled>Acheter</button>
-                    </div>
-                </div>
-            </article>
-
-            <article class="card">
-                <div class="card-visuel">🥣</div>
-                <div class="card-corps">
-                    <h2>Soupe de courge et châtaignes (75 cl)</h2>
-                    <p class="card-desc">Velouté prêt à réchauffer, préparé avec les récoltes d'automne.</p>
-                    <div class="card-bas">
-                        <span class="prix">6,20 €</span>
-                        <button type="button" class="btn-achat" disabled>Acheter</button>
-                    </div>
-                </div>
-            </article>
-
-            <article class="card">
-                <div class="card-visuel">🧺</div>
-                <div class="card-corps">
-                    <h2>Panier terroir « Au Bon Accueil »</h2>
-                    <p class="card-desc">Coffret garni : 1 confiture, 1 saucisson, 1 terrine et 1 pot de miel.</p>
-                    <div class="card-bas">
-                        <span class="prix">27,50 €</span>
-                        <button type="button" class="btn-achat" disabled>Acheter</button>
-                    </div>
-                </div>
-            </article>
-        </section>
-    </main>
-
-    <!-- PIED DE PAGE -->
-    <footer class="pied-page" id="contact-footer">
-        <div class="conteneur">
-            <div class="pied-contenu">
-                <div class="pied-colonne">
-                    <h3>Au bon accueil</h3>
-                    <p>Chemin du Petit Verger</p>
-                    <p>72000 Vallée des Prés, France</p>
-                </div>
-                <div class="pied-colonne">
-                    <h3>Contact & Accueil</h3>
-                    <p>Téléphone : 02 43 00 12 34</p>
-                    <a href="mailto:contact@aubonaccueil.fr">contact@aubonaccueil.fr</a>
-                    <p>Arrivées à partir de 16h00 — Départs jusqu'à 11h00</p>
-                </div>
-                <div class="pied-colonne">
-                    <h3>Navigation</h3>
-                    <a href="#">Accueil</a>
-                    <a href="#">Le Restaurant</a>
-                    <a href="#nos-chambres">Chambres d'hôtes</a>
-                    <a href="#">Produits de la ferme</a>
-                    <a href="#reservation">Réserver une nuitée</a>
+    <section class="grid-card" aria-label="Catalogue des produits">
+        <article class="card">
+            <div class="card-visuel">
+                <img src="../assets/Pommes-de-terre.jpg" alt="Pommes de terre d'altitude (2,5 kg)">
+            </div>
+            <div class="card-corps">
+                <h2>Pommes de terre d'altitude (2,5 kg)</h2>
+                <p class="card-desc">Variété à chair ferme cultivée en terrasse à 1 150 m d'altitude.</p>
+                <div class="card-bas">
+                    <span class="prix">6,50 €</span>
+                    <button type="button" class="btn-achat" disabled>Acheter</button>
                 </div>
             </div>
-            <div class="mentions-legales">
-                <p>© 2026 Au bon accueil — Tous droits réservés | <a href="mentionsLegales.html">Mentions légales &amp; Politique de confidentialité</a></p>
+        </article>
+
+        <article class="card">
+            <div class="card-visuel">
+                <img src="../assets/carottes.jpg" alt="Botte de carottes tardives (1 kg)">
+            </div>
+            <div class="card-corps">
+                <h2>Botte de carottes tardives (1 kg)</h2>
+                <p class="card-desc">Récoltées à la main, sucrées et croquantes, idéales crues ou rôties.</p>
+                <div class="card-bas">
+                    <span class="prix">3,80 €</span>
+                    <button type="button" class="btn-achat" disabled>Acheter</button>
+                </div>
+            </div>
+        </article>
+
+        <article class="card">
+            <div class="card-visuel">
+                <img src="../assets/myrtille.jpg" alt="Confiture de myrtilles sauvages (320 g)">
+            </div>
+            <div class="card-corps">
+                <h2>Confiture de myrtilles sauvages (320 g)</h2>
+                <p class="card-desc">Cuisson douce au chaudron avec peu de sucre, recette de l'auberge.</p>
+                <div class="card-bas">
+                    <span class="prix">7,20 €</span>
+                    <button type="button" class="btn-achat" disabled>Acheter</button>
+                </div>
+            </div>
+        </article>
+
+        <article class="card">
+            <div class="card-visuel">
+                <img src="../assets/boeuf.jpg" alt="Colis découverte bœuf des Alpes (3 kg)">
+            </div>
+            <div class="card-corps">
+                <h2>Colis découverte bœuf des Alpes (3 kg)</h2>
+                <p class="card-desc">Assortiment de pièces à griller et à mijoter issu de notre élevage.</p>
+                <div class="card-bas">
+                    <span class="prix">48,00 €</span>
+                    <button type="button" class="btn-achat" disabled>Acheter</button>
+                </div>
+            </div>
+        </article>
+
+        <article class="card">
+            <div class="card-visuel">
+                <img src="../assets/saucisson.jpg" alt="Saucisson sec des sommets">
+            </div>
+            <div class="card-corps">
+                <h2>Saucisson sec des sommets</h2>
+                <p class="card-desc">Affiné en séchoir ventilé naturel, aromatisé au poivre et aux herbes.</p>
+                <div class="card-bas">
+                    <span class="prix">8,90 €</span>
+                    <button type="button" class="btn-achat" disabled>Acheter</button>
+                </div>
+            </div>
+        </article>
+
+        <article class="card">
+            <div class="card-visuel">
+                <img src="../assets/terrine.webp" alt="Terrine de campagne aux herbes (180 g)">
+            </div>
+            <div class="card-corps">
+                <h2>Terrine de campagne aux herbes (180 g)</h2>
+                <p class="card-desc">Préparée artisanalement avec de la viande de la ferme et du thym serpolet.</p>
+                <div class="card-bas">
+                    <span class="prix">5,90 €</span>
+                    <button type="button" class="btn-achat" disabled>Acheter</button>
+                </div>
+            </div>
+        </article>
+
+        <article class="card">
+            <div class="card-visuel">
+                <img src="../assets/tomme.jpg" alt="Tomme d'alpage affinée (env. 500 g)">
+            </div>
+            <div class="card-corps">
+                <h2>Tomme d'alpage affinée (env. 500 g)</h2>
+                <p class="card-desc">Pâte pressée non cuite affinée 3 mois sur planches d'épicéa.</p>
+                <div class="card-bas">
+                    <span class="prix">11,40 €</span>
+                    <button type="button" class="btn-achat" disabled>Acheter</button>
+                </div>
+            </div>
+        </article>
+
+        <article class="card">
+            <div class="card-visuel">
+                <img src="../assets/miel.avif" alt="Miel de fleurs de montagne (250 g)">
+            </div>
+            <div class="card-corps">
+                <h2>Miel de fleurs de montagne (250 g)</h2>
+                <p class="card-desc">Récolte d'été aux notes florales et légèrement boisées.</p>
+                <div class="card-bas">
+                    <span class="prix">8,50 €</span>
+                    <button type="button" class="btn-achat" disabled>Acheter</button>
+                </div>
+            </div>
+        </article>
+
+        <article class="card">
+            <div class="card-visuel">
+                <img src="../assets/soupe.jpg" alt="Soupe de courge et châtaignes (75 cl)">
+            </div>
+            <div class="card-corps">
+                <h2>Soupe de courge et châtaignes (75 cl)</h2>
+                <p class="card-desc">Velouté prêt à réchauffer, préparé avec les récoltes d'automne.</p>
+                <div class="card-bas">
+                    <span class="prix">6,20 €</span>
+                    <button type="button" class="btn-achat" disabled>Acheter</button>
+                </div>
+            </div>
+        </article>
+
+        <article class="card">
+            <div class="card-visuel">
+                <img src="../assets/panier.jpg" alt="Panier terroir « Au Bon Accueil »">
+            </div>
+            <div class="card-corps">
+                <h2>Panier terroir « Au Bon Accueil »</h2>
+                <p class="card-desc">Coffret garni : 1 confiture, 1 saucisson, 1 terrine et 1 pot de miel.</p>
+                <div class="card-bas">
+                    <span class="prix">27,50 €</span>
+                    <button type="button" class="btn-achat" disabled>Acheter</button>
+                </div>
+            </div>
+        </article>
+    </section>
+</main>
+
+<!-- PIED DE PAGE -->
+<footer class="pied-page" id="contact-footer">
+    <div class="conteneur">
+        <div class="pied-contenu">
+            <div class="pied-colonne">
+                <h3>Au bon accueil</h3>
+                <p>Chemin du Petit Verger</p>
+                <p>72000 Vallée des Prés, France</p>
+            </div>
+            <div class="pied-colonne">
+                <h3>Contact & Accueil</h3>
+                <p>Téléphone : 02 43 00 12 34</p>
+                <a href="mailto:contact@aubonaccueil.fr">contact@aubonaccueil.fr</a>
+                <p>Arrivées à partir de 16h00 — Départs jusqu'à 11h00</p>
+            </div>
+            <div class="pied-colonne">
+                <h3>Navigation</h3>
+                <a href="#">Accueil</a>
+                <a href="#">Le Restaurant</a>
+                <a href="#nos-chambres">Chambres d'hôtes</a>
+                <a href="#">Produits de la ferme</a>
+                <a href="#reservation">Réserver une nuitée</a>
             </div>
         </div>
-    </footer>
-    <script src="../js/translate.js"></script>
+        <div class="mentions-legales">
+            <p>© 2026 Au bon accueil — Tous droits réservés | <a href="mentionsLegales.html">Mentions légales & Politique de confidentialité</a></p>
+        </div>
+    </div>
+</footer>
+<script src="../js/translate.js"></script>
 
 </body>
 
 </html>
+
+<style>
+.card-visuel {
+overflow: hidden;
+}
+
+.card-visuel img {
+width: 100%;
+height: 100%;
+object-fit: cover;
+display: block;
+}</style>
