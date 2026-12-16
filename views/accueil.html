@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -8,96 +9,100 @@
     <title>Au Bon Accueil</title>
 </head>
 <script src="../js/carousel.js" defer></script>
+
 <body>
-<!-- EN-TÊTE DU SITE -->
+    <!-- EN-TÊTE DU SITE -->
     <header class="entete">
         <div class="conteneur entete-contenu">
-          <a href="#" class="logo" aria-label="Accueil Au bon accueil">
-            <span>🌿 Au bon accueil</span>
-          </a>
-          <nav class="navigation" aria-label="Navigation principale">
-            <ul>
-              <li><a href="accueil.html" class="actif" aria-current="page">Accueil</a></li>
-              <li><a href="Carte.html">Le Restaurant</a></li>
-              <li><a href="Chambre_Hote_Code.html">Chambres d'hôtes</a></li>
-              <li><a href="PProduit_Ferme.html">Produits de la ferme</a></li>
-            </ul>
-          </nav>
+            <a href="#" class="logo" aria-label="Accueil Au bon accueil">
+                <span>🌿 Au bon accueil</span>
+            </a>
+            <nav class="navigation" aria-label="Navigation principale">
+                <ul>
+                    <li><a href="accueil.html" class="actif" aria-current="page">Accueil</a></li>
+                    <li><a href="Carte.html">Le Restaurant</a></li>
+                    <li><a href="Chambre_Hote_Code.html">Chambres d'hôtes</a></li>
+                    <li><a href="PProduit_Ferme.html">Produits de la ferme</a></li>
+                    <button type="button" id="btn-translate-toggle" onclick="toggleLanguage()">
+                        Anglais
+                    </button>
+                </ul>
+            </nav>
         </div>
     </header>
 
     <section class="resumeSite">
-    <!-- Présentation de la ferme-auberge -->
-    <div class="resume-contenu">
+        <!-- Présentation de la ferme-auberge -->
+        <div class="resume-contenu">
 
-        <div class="title">
-            <h1>Bienvenue à la ferme-auberge Au Bon Accueil</h1>
-            <p class="sous-titre">Découvrez notre établissement et nos activités</p>
+            <div class="title">
+                <h1>Bienvenue à la ferme-auberge Au Bon Accueil</h1>
+                <p class="sous-titre">Découvrez notre établissement et nos activités</p>
+            </div>
+
+            <div class="description">
+                <p>
+                    Nous sommes des fermiers qui vivent de leurs produits bio et de leur
+                    restaurants mais vous savez l'agriculture ça ne rapporte pas trop...
+                </p>
+
+                <p>
+                    Pour y remédier, nous avons décider de fusionner le social et notre
+                    savoir faire et le mettre à votre profit en vous offrant un endroit
+                    où dormir pour la nuit voir pour des vacances !
+                </p>
+
+                <p>
+                    Originaires du Mans situé dans la Sarthe, vous pourrez aussi
+                    découvrir la culture de notre région !
+                </p>
+            </div>
+            <div class="avis">
+                <a href="avis.html" class="avisbutton">Partager mon avis</a>
+            </div>
+
+
         </div>
 
-        <div class="description">
-            <p>
-                Nous sommes des fermiers qui vivent de leurs produits bio et de leur
-                restaurants mais vous savez l'agriculture ça ne rapporte pas trop...
-            </p>
+        <!-- Informations pratiques -->
+        <aside class="informations">
 
-            <p>
-                Pour y remédier, nous avons décider de fusionner le social et notre
-                savoir faire et le mettre à votre profit en vous offrant un endroit
-                où dormir pour la nuit voir pour des vacances !
-            </p>
+            <h2>Informations pratiques</h2>
 
-            <p>
-                Originaires du Mans situé dans la Sarthe, vous pourrez aussi 
-                découvrir la culture de notre région !
-            </p>
-        </div>
-        <div class="avis">
-            <a href="avis.html" class="avisbutton">Partager mon avis</a>
-        </div>
-        
+            <div class="information-item">
+                <h3>Type d'établissement</h3>
+                <p>Ferme-auberge</p>
+            </div>
 
-    </div>
+            <div class="information-item">
+                <h3>Adresse</h3>
+                <p>7 Chemin du Petit Verger</p>
+                <p>72000 Vallée des Prés</p>
+                <p>Sarthe / Pays de la Loire</p>
+            </div>
 
-    <!-- Informations pratiques -->
-    <aside class="informations">
+            <div class="information-item">
+                <h3>Coordonnées</h3>
+                <p>Téléphone : 02 43 00 12 34</p>
+                <p>Email : contact@aubonaccueil.fr</p>
+            </div>
 
-        <h2>Informations pratiques</h2>
+            <div class="information-item">
+                <h3>Horaires d'ouverture</h3>
+                <ul>
+                    <li>Lundi : 8h00 - 22h00</li>
+                    <li>Mardi : 8h00 - 23h00</li>
+                    <li>Mercredi : 8h00 - 23h00</li>
+                    <li>Jeudi : 8h00 - 23h00</li>
+                    <li>Vendredi : 8h00 - 23h00</li>
+                    <li>Samedi : 8h00 - 23h00</li>
+                    <li>Dimanche : 8h00 - 21h00</li>
+                </ul>
+            </div>
 
-        <div class="information-item">
-            <h3>Type d'établissement</h3>
-            <p>Ferme-auberge</p>
-        </div>
+        </aside>
 
-        <div class="information-item">
-            <h3>Adresse</h3>
-            <p>7 Chemin du Petit Verger</p>
-            <p>72000 Vallée des Prés</p>
-            <p>Sarthe / Pays de la Loire</p>
-        </div>
-
-        <div class="information-item">
-            <h3>Coordonnées</h3>
-            <p>Téléphone : 02 43 00 12 34</p>
-            <p>Email : contact@aubonaccueil.fr</p>
-        </div>
-
-        <div class="information-item">
-            <h3>Horaires d'ouverture</h3>
-            <ul>
-                <li>Lundi : 8h00 - 22h00</li>
-                <li>Mardi : 8h00 - 23h00</li>
-                <li>Mercredi : 8h00 - 23h00</li>
-                <li>Jeudi : 8h00 - 23h00</li>
-                <li>Vendredi : 8h00 - 23h00</li>
-                <li>Samedi : 8h00 - 23h00</li>
-                <li>Dimanche : 8h00 - 21h00</li>
-            </ul>
-        </div>
-
-    </aside>
-
-</section>
+    </section>
 
     <section class="equipe">
 
@@ -120,8 +125,7 @@
                 <!-- MEMBRE 1 -->
                 <article class="personne-card">
                     <div class="personne-photo">
-                        <img src="../assets/staff1.jfif"
-                            alt="Photo du premier membre de l'équipe">
+                        <img src="../assets/staff1.jfif" alt="Photo du premier membre de l'équipe">
                     </div>
 
                     <div class="personne-infos">
@@ -137,17 +141,16 @@
                 <!-- MEMBRE 2 -->
                 <article class="personne-card">
                     <div class="personne-photo">
-                        <img src="../assets/staff2.jfif"
-                            alt="Photo du deuxième membre de l'équipe">
+                        <img src="../assets/staff2.jfif" alt="Photo du deuxième membre de l'équipe">
                     </div>
 
                     <div class="personne-infos">
                         <h4>Did John J. </h4>
                         <span class="personne-role">Vice propriétaire</span>
                         <p>
-                            Le meilleur ami de Jeannot ! 
+                            Le meilleur ami de Jeannot !
                             C'est le vice propriétaire qui a contribué
-                            à l'ouverture du bon accueil ! 
+                            à l'ouverture du bon accueil !
                         </p>
                     </div>
                 </article>
@@ -155,8 +158,7 @@
                 <!-- MEMBRE 3 -->
                 <article class="personne-card">
                     <div class="personne-photo">
-                        <img src="../assets/staff3.jfif"
-                            alt="Photo du troisième membre de l'équipe">
+                        <img src="../assets/staff3.jfif" alt="Photo du troisième membre de l'équipe">
                     </div>
 
                     <div class="personne-infos">
@@ -192,8 +194,7 @@
                 <!-- DÉVELOPPEUR 1 -->
                 <article class="developpeur-card">
                     <div class="developpeur-photo">
-                        <img src="../assets/dev1.jpg"
-                            alt="Photo du développeur 1">
+                        <img src="../assets/dev1.jpg" alt="Photo du développeur 1">
                     </div>
                     <h4>Lepoittevin Maxime</h4>
                     <span>Développeur</span>
@@ -202,8 +203,7 @@
                 <!-- DÉVELOPPEUR 2 -->
                 <article class="developpeur-card">
                     <div class="developpeur-photo">
-                        <img src="../assets/dev2.png"
-                            alt="Photo du développeur 2">
+                        <img src="../assets/dev2.png" alt="Photo du développeur 2">
                     </div>
                     <h4>Leprêtre Louka</h4>
                     <span>Développeur</span>
@@ -212,8 +212,7 @@
                 <!-- DÉVELOPPEUR 3 -->
                 <article class="developpeur-card">
                     <div class="developpeur-photo">
-                        <img src="../assets/dev3.png"
-                            alt="Photo du développeur 3">
+                        <img src="../assets/dev3.png" alt="Photo du développeur 3">
                     </div>
                     <h4>Margogne Louis</h4>
                     <span>Développeur</span>
@@ -222,8 +221,7 @@
                 <!-- DÉVELOPPEUR 4 -->
                 <article class="developpeur-card">
                     <div class="developpeur-photo">
-                        <img src="../assets/dev4.png"
-                            alt="Photo du développeur 4">
+                        <img src="../assets/dev4.png" alt="Photo du développeur 4">
                     </div>
                     <h4>Rousseau Mathéo</h4>
                     <span>Développeur</span>
@@ -236,111 +234,114 @@
     </section>
 
 
-<section class="valeur">
+    <section class="valeur">
 
-    <!-- TITRE -->
-    <div class="valeur-titre">
-        <h2>Nos valeurs</h2>
-        <p>
-            Ce qui nous tient à cœur et guide notre travail au quotidien.
-        </p>
-    </div>
-
-    <!-- GRILLE DES VALEURS -->
-    <div class="valeur-grille">
-
-        <!-- VALEUR 1 -->
-        <article class="valeur-card">
-            <div class="valeur-icone">🌱</div>
-            <h3>Respect de la nature</h3>
+        <!-- TITRE -->
+        <div class="valeur-titre">
+            <h2>Nos valeurs</h2>
             <p>
-                Nous accordons une importance particulière à notre
-                environnement et à sa préservation.
+                Ce qui nous tient à cœur et guide notre travail au quotidien.
             </p>
-        </article>
+        </div>
 
-        <!-- VALEUR 2 -->
-        <article class="valeur-card">
-            <div class="valeur-icone">🥕</div>
-            <h3>Produits locaux</h3>
-            <p>
-                Nous souhaitons mettre en avant les produits du terroir
-                et les richesses de notre région.
-            </p>
-        </article>
+        <!-- GRILLE DES VALEURS -->
+        <div class="valeur-grille">
 
-        <!-- VALEUR 3 -->
-        <article class="valeur-card">
-            <div class="valeur-icone">❤️</div>
-            <h3>Convivialité</h3>
-            <p>
-                Nous souhaitons offrir à chaque visiteur un accueil
-                chaleureux et un moment agréable.
-            </p>
-        </article>
+            <!-- VALEUR 1 -->
+            <article class="valeur-card">
+                <div class="valeur-icone">🌱</div>
+                <h3>Respect de la nature</h3>
+                <p>
+                    Nous accordons une importance particulière à notre
+                    environnement et à sa préservation.
+                </p>
+            </article>
 
-        <!-- VALEUR 4 -->
-        <article class="valeur-card">
-            <div class="valeur-icone">🍽️</div>
-            <h3>Authenticité</h3>
-            <p>
-                Nous souhaitons préserver l'esprit de la ferme-auberge
-                et proposer une expérience authentique.
-            </p>
-        </article>
+            <!-- VALEUR 2 -->
+            <article class="valeur-card">
+                <div class="valeur-icone">🥕</div>
+                <h3>Produits locaux</h3>
+                <p>
+                    Nous souhaitons mettre en avant les produits du terroir
+                    et les richesses de notre région.
+                </p>
+            </article>
 
-        <!-- VALEUR 5 -->
-        <article class="valeur-card">
-            <div class="valeur-icone">🤝</div>
-            <h3>Partage</h3>
-            <p>
-                Nous aimons partager notre passion, notre savoir-faire
-                et notre univers avec nos visiteurs.
-            </p>
-        </article>
+            <!-- VALEUR 3 -->
+            <article class="valeur-card">
+                <div class="valeur-icone">❤️</div>
+                <h3>Convivialité</h3>
+                <p>
+                    Nous souhaitons offrir à chaque visiteur un accueil
+                    chaleureux et un moment agréable.
+                </p>
+            </article>
 
-        <!-- VALEUR 6 -->
-        <article class="valeur-card">
-            <div class="valeur-icone">⭐</div>
-            <h3>Qualité</h3>
-            <p>
-                Nous accordons de l'importance à la qualité de nos
-                prestations et à la satisfaction de nos visiteurs.
-            </p>
-        </article>
+            <!-- VALEUR 4 -->
+            <article class="valeur-card">
+                <div class="valeur-icone">🍽️</div>
+                <h3>Authenticité</h3>
+                <p>
+                    Nous souhaitons préserver l'esprit de la ferme-auberge
+                    et proposer une expérience authentique.
+                </p>
+            </article>
 
-    </div>
+            <!-- VALEUR 5 -->
+            <article class="valeur-card">
+                <div class="valeur-icone">🤝</div>
+                <h3>Partage</h3>
+                <p>
+                    Nous aimons partager notre passion, notre savoir-faire
+                    et notre univers avec nos visiteurs.
+                </p>
+            </article>
 
-</section>
+            <!-- VALEUR 6 -->
+            <article class="valeur-card">
+                <div class="valeur-icone">⭐</div>
+                <h3>Qualité</h3>
+                <p>
+                    Nous accordons de l'importance à la qualité de nos
+                    prestations et à la satisfaction de nos visiteurs.
+                </p>
+            </article>
+
+        </div>
+
+    </section>
 
     <!-- PIED DE PAGE -->
-  <footer class="pied-page" id="contact-footer">
-    <div class="conteneur">
-      <div class="pied-contenu">
-        <div class="pied-colonne">
-          <h3>Au bon accueil</h3>
-          <p>Chemin du Petit Verger</p>
-          <p>72000 Vallée des Prés, France</p>
+    <footer class="pied-page" id="contact-footer">
+        <div class="conteneur">
+            <div class="pied-contenu">
+                <div class="pied-colonne">
+                    <h3>Au bon accueil</h3>
+                    <p>Chemin du Petit Verger</p>
+                    <p>72000 Vallée des Prés, France</p>
+                </div>
+                <div class="pied-colonne">
+                    <h3>Contact & Accueil</h3>
+                    <p>Téléphone : 02 43 00 12 34</p>
+                    <a href="mailto:contact@aubonaccueil.fr">contact@aubonaccueil.fr</a>
+                    <p>Arrivées à partir de 16h00 — Départs jusqu'à 11h00</p>
+                </div>
+                <div class="pied-colonne">
+                    <h3>Navigation</h3>
+                    <a href="#">Accueil</a>
+                    <a href="#">Le Restaurant</a>
+                    <a href="#nos-chambres">Chambres d'hôtes</a>
+                    <a href="#">Produits de la ferme</a>
+                    <a href="#reservation">Réserver une nuitée</a>
+                </div>
+            </div>
+            <div class="mentions-legales">
+                <p>© 2026 Au bon accueil — Tous droits réservés | Mentions légales & Politique de confidentialité</p>
+            </div>
         </div>
-        <div class="pied-colonne">
-          <h3>Contact & Accueil</h3>
-          <p>Téléphone : 02 43 00 12 34</p>
-          <a href="mailto:contact@aubonaccueil.fr">contact@aubonaccueil.fr</a>
-          <p>Arrivées à partir de 16h00 — Départs jusqu'à 11h00</p>
-        </div>
-        <div class="pied-colonne">
-          <h3>Navigation</h3>
-          <a href="#">Accueil</a>
-          <a href="#">Le Restaurant</a>
-          <a href="#nos-chambres">Chambres d'hôtes</a>
-          <a href="#">Produits de la ferme</a>
-          <a href="#reservation">Réserver une nuitée</a>
-        </div>
-      </div>
-      <div class="mentions-legales">
-        <p>© 2026 Au bon accueil — Tous droits réservés | Mentions légales & Politique de confidentialité</p>
-      </div>
-    </div>
-  </footer>
+    </footer>
+    <script src="../js/translate.js"></script>
+
 </body>
+
 </html>
