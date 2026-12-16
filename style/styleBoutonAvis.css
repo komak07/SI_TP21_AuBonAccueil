@@ -22,3 +22,154 @@
   border-color: var(--couleur-jaune);
   outline: none;
 }
+
+/* ==========================================================================
+   APERÇU AVIS SUR LA PAGE D'ACCUEIL (PreviewAvis.css)
+   S'appuie sur les variables de style.css
+   ========================================================================== */
+
+/* Conteneur qui aligne l'aperçu et le bouton */
+.apercu-avis-zone {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1.25rem;
+}
+
+/* Bloc principal compact */
+.preview-avis {
+  background-color: var(--couleur-fond);
+  border: 2px solid var(--couleur-vert);
+  border-radius: 14px;
+  padding: 1.1rem 1.25rem;
+  max-width: 540px;
+  box-shadow: 0 6px 16px rgba(50, 168, 60, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, outline 0.2s ease;
+}
+
+.preview-avis:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(50, 168, 60, 0.14);
+  outline: 2px solid var(--couleur-jaune);
+}
+
+/* Introduction compacte */
+.preview-intro {
+  padding-bottom: 0.85rem;
+  margin-bottom: 0.85rem;
+  border-bottom: 1.5px solid rgba(50, 168, 60, 0.25);
+}
+
+.preview-intro-entete {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.35rem;
+}
+
+.preview-label {
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: 700;
+  font-size: 1rem;
+  color: var(--couleur-vert);
+}
+
+.preview-note {
+  background-color: var(--couleur-jaune);
+  color: var(--couleur-texte);
+  border: 1.5px solid var(--couleur-vert);
+  border-radius: 999px;
+  padding: 0.15rem 0.65rem;
+  font-size: 0.82rem;
+  white-space: nowrap;
+}
+
+.preview-note span {
+  opacity: 0.85;
+}
+
+.preview-resume {
+  font-size: 0.88rem;
+  line-height: 1.45;
+  color: var(--couleur-texte);
+  margin: 0;
+}
+
+/* Carte d'avis représentatif compacte */
+.preview-carte-haut {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.preview-badge {
+  background-color: var(--couleur-jaune);
+  color: var(--couleur-texte);
+  border: 1px solid var(--couleur-vert);
+  border-radius: 999px;
+  padding: 0.15rem 0.6rem;
+  font-size: 0.76rem;
+  font-weight: 700;
+}
+
+.preview-etoiles {
+  color: var(--couleur-vert);
+  font-size: 0.9rem;
+  letter-spacing: 1px;
+  font-weight: 700;
+}
+
+.preview-citation {
+  font-size: 0.9rem;
+  line-height: 1.5;
+  color: var(--couleur-texte);
+  margin-bottom: 0.75rem;
+}
+
+/* Pied compact de l'avis */
+.preview-auteur {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  font-size: 0.82rem;
+}
+
+.preview-avatar {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background-color: var(--couleur-vert);
+  color: var(--couleur-jaune);
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: 700;
+  font-size: 0.72rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.preview-auteur-nom {
+  font-weight: 700;
+  color: var(--couleur-texte);
+}
+
+.preview-auteur-lieu {
+  color: #3a4a3c;
+}
+
+/* Adaptation mobile : bouton pleine largeur sous la carte */
+@media (max-width: 600px) {
+  .apercu-avis-zone {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .preview-avis {
+    max-width: 100%;
+  }
+}
