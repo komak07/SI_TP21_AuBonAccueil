@@ -2,94 +2,99 @@
 <html lang="en">
 
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="stylesheet" href="../style/styleAccueil.css">
-  <link rel="stylesheet" href="../style/styleBoutonAvis.css">
-  <title>Au Bon Accueil</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../style/styleAccueil.css">
+    <link rel="stylesheet" href="../style/styleBoutonAvis.css">
+    <title>Au Bon Accueil</title>
 </head>
 <script src="../js/carousel.js" defer></script>
 
 <body>
-  <!-- EN-TÊTE DU SITE -->
-  <header class="entete">
-    <div class="conteneur entete-contenu">
-      <a href="#" class="logo" aria-label="Accueil Au bon accueil">
-        <span>🌿 Au bon accueil</span>
-      </a>
-      <nav class="navigation" aria-label="Navigation principale">
-        <ul>
-          <li><a href="accueil.html" class="actif" aria-current="page">Accueil</a></li>
-          <li><a href="Carte.html">Le Restaurant</a></li>
-          <li><a href="Chambre_Hote_Code.html">Chambres d'hôtes</a></li>
-          <li><a href="PProduit_Ferme.html">Produits de la ferme</a></li>
-        </ul>
-      </nav>
-    </div>
-  </header>
-
-  <section class="resumeSite">
-    <!-- Présentation de la ferme-auberge -->
-    <div class="resume-contenu">
-
-      <div class="title">
-        <h1>Bienvenue à la ferme-auberge Au Bon Accueil</h1>
-        <p class="sous-titre">Découvrez notre établissement et nos activités</p>
-      </div>
-
-      <div class="description">
-        <p>
-          Nous sommes des fermiers qui vivent de leurs produits bio et de leur
-          restaurants mais vous savez l'agriculture ça ne rapporte pas trop...
-        </p>
-
-        <p>
-          Pour y remédier, nous avons décider de fusionner le social et notre
-          savoir faire et le mettre à votre profit en vous offrant un endroit
-          où dormir pour la nuit voir pour des vacances !
-        </p>
-
-        <p>
-          Originaires du Mans situé dans la Sarthe, vous pourrez aussi
-          découvrir la culture de notre région !
-        </p>
-      </div>
-      <div class="apercu-avis-zone">
-        <div class="preview-avis">
-          <!-- Introduction compacte -->
-          <div class="preview-intro">
-            <div class="preview-intro-entete">
-              <span class="preview-label">Avis voyageurs &amp; boutique</span>
-              <span class="preview-note">★★★★★ <strong>4,9/5</strong> <span>(6 avis)</span></span>
-            </div>
-            <p class="preview-resume">
-              Ce que nos hôtes et clients retiennent de nos chambres, de la ferme et de nos paniers du terroir.
-            </p>
-          </div>
-
-          <!-- Avis compact représentatif -->
-          <article class="preview-carte">
-            <div class="preview-carte-haut">
-              <span class="preview-badge">🏡 Chambre &amp; Boutique</span>
-              <span class="preview-etoiles" aria-label="5 étoiles sur 5">★★★★★</span>
-            </div>
-            <p class="preview-citation">
-              « Un séjour reposant au calme de la ferme, un petit-déjeuner aux œufs frais et un panier de légumes et fromages qui a régalé toute la semaine. »
-            </p>
-            <div class="preview-auteur">
-              <span class="preview-avatar">CL</span>
-              <span class="preview-auteur-nom">Claire &amp; Lucas</span>
-              <span class="preview-auteur-lieu">• Séjour en octobre</span>
-            </div>
-          </article>
+    <!-- EN-TÊTE DU SITE -->
+    <header class="entete">
+        <div class="conteneur entete-contenu">
+            <a href="#" class="logo" aria-label="Accueil Au bon accueil">
+                <span>🌿 Au bon accueil</span>
+            </a>
+            <nav class="navigation" aria-label="Navigation principale">
+                <ul>
+                    <li><a href="accueil.html" class="actif" aria-current="page">Accueil</a></li>
+                    <li><a href="Carte.html">Le Restaurant</a></li>
+                    <li><a href="Chambre_Hote_Code.html">Chambres d'hôtes</a></li>
+                    <li><a href="PProduit_Ferme.html">Produits de la ferme</a></li>
+                    <button type="button" id="btn-translate-toggle" onclick="toggleLanguage()">
+                        Anglais
+                    </button>
+                </ul>
+            </nav>
         </div>
+    </header>
 
-        <a href="avis.html" class="avisbutton">Voire tous les avis</a>
-      </div>
+    <section class="resumeSite">
+        <!-- Présentation de la ferme-auberge -->
+        <div class="resume-contenu">
+
+            <div class="title">
+                <h1>Bienvenue à la ferme-auberge Au Bon Accueil</h1>
+                <p class="sous-titre">Découvrez notre établissement et nos activités</p>
+            </div>
+
+            <div class="description">
+                <p>
+                    Nous sommes des fermiers qui vivent de leurs produits bio et de leur
+                    restaurants mais vous savez l'agriculture ça ne rapporte pas trop...
+                </p>
+
+                <p>
+                    Pour y remédier, nous avons décider de fusionner le social et notre
+                    savoir faire et le mettre à votre profit en vous offrant un endroit
+                    où dormir pour la nuit voir pour des vacances !
+                </p>
+
+                <p>
+                    Originaires du Mans situé dans la Sarthe, vous pourrez aussi
+                    découvrir la culture de notre région !
+                </p>
+            </div>
+            <div class="apercu-avis-zone">
+                <div class="preview-avis">
+                    <!-- Introduction compacte -->
+                    <div class="preview-intro">
+                        <div class="preview-intro-entete">
+                            <span class="preview-label">Avis voyageurs &amp; boutique</span>
+                            <span class="preview-note">★★★★★ <strong>4,9/5</strong> <span>(6 avis)</span></span>
+                        </div>
+                        <p class="preview-resume">
+                            Ce que nos hôtes et clients retiennent de nos chambres, de la ferme et de nos paniers du
+                            terroir.
+                        </p>
+                    </div>
+
+                    <!-- Avis compact représentatif -->
+                    <article class="preview-carte">
+                        <div class="preview-carte-haut">
+                            <span class="preview-badge">🏡 Chambre &amp; Boutique</span>
+                            <span class="preview-etoiles" aria-label="5 étoiles sur 5">★★★★★</span>
+                        </div>
+                        <p class="preview-citation">
+                            « Un séjour reposant au calme de la ferme, un petit-déjeuner aux œufs frais et un panier de
+                            légumes et fromages qui a régalé toute la semaine. »
+                        </p>
+                        <div class="preview-auteur">
+                            <span class="preview-avatar">CL</span>
+                            <span class="preview-auteur-nom">Claire &amp; Lucas</span>
+                            <span class="preview-auteur-lieu">• Séjour en octobre</span>
+                        </div>
+                    </article>
+                </div>
+
+                <a href="avis.html" class="avisbutton">Voire tous les avis</a>
+            </div>
 
 
 
-    </div>
+        </div>
 
         <!-- Informations pratiques -->
         <aside class="informations">
@@ -133,15 +138,15 @@
 
 
     <section class="equipe">
-      <div class="equipe-titre">
-        <h2>Notre équipe</h2>
-        <p>
-          Derrière Au Bon Accueil, des personnes passionnées
-          qui vous accueillent et font vivre notre établissement.
-        </p>
-      </div>
+        <div class="equipe-titre">
+            <h2>Notre équipe</h2>
+            <p>
+                Derrière Au Bon Accueil, des personnes passionnées
+                qui vous accueillent et font vivre notre établissement.
+            </p>
+        </div>
 
-      <!-- ÉQUIPE DE LA FERME-AUBERGE -->
+        <!-- ÉQUIPE DE LA FERME-AUBERGE -->
         <div class="equipe-sur-place">
 
             <h3>L'équipe sur place</h3>
@@ -197,47 +202,47 @@
                     </div>
                 </article>
 
+            </div>
         </div>
-      </div>
 
-      <div class="equipe-separation"></div>
-      <div class="developpeurs">
-        <h3>Les développeurs du site</h3>
-        <p class="developpeurs-description">
-          Derrière ce site se trouve une équipe de quatre développeurs
-          qui ont travaillé ensemble à sa conception et à sa réalisation.
-        </p>
-        <div class="developpeurs-grille">
-          <article class="developpeur-card">
-            <div class="developpeur-photo">
-              <img src="../assets/dev1.jpg" alt="Photo du développeur 1">
+        <div class="equipe-separation"></div>
+        <div class="developpeurs">
+            <h3>Les développeurs du site</h3>
+            <p class="developpeurs-description">
+                Derrière ce site se trouve une équipe de quatre développeurs
+                qui ont travaillé ensemble à sa conception et à sa réalisation.
+            </p>
+            <div class="developpeurs-grille">
+                <article class="developpeur-card">
+                    <div class="developpeur-photo">
+                        <img src="../assets/dev1.jpg" alt="Photo du développeur 1">
+                    </div>
+                    <h4>Lepoittevin Maxime</h4>
+                    <span>Développeur</span>
+                </article>
+                <article class="developpeur-card">
+                    <div class="developpeur-photo">
+                        <img src="../assets/dev2.png" alt="Photo du développeur 2">
+                    </div>
+                    <h4>Leprêtre Louka</h4>
+                    <span>Développeur</span>
+                </article>
+                <article class="developpeur-card">
+                    <div class="developpeur-photo">
+                        <img src="../assets/dev3.png" alt="Photo du développeur 3">
+                    </div>
+                    <h4>Margogne Louis</h4>
+                    <span>Développeur</span>
+                </article>
+                <article class="developpeur-card">
+                    <div class="developpeur-photo">
+                        <img src="../assets/dev4.png" alt="Photo du développeur 4">
+                    </div>
+                    <h4>Rousseau Mathéo</h4>
+                    <span>Développeur</span>
+                </article>
             </div>
-            <h4>Lepoittevin Maxime</h4>
-            <span>Développeur</span>
-          </article>
-          <article class="developpeur-card">
-            <div class="developpeur-photo">
-              <img src="../assets/dev2.png" alt="Photo du développeur 2">
-            </div>
-            <h4>Leprêtre Louka</h4>
-            <span>Développeur</span>
-          </article>
-          <article class="developpeur-card">
-            <div class="developpeur-photo">
-              <img src="../assets/dev3.png" alt="Photo du développeur 3">
-            </div>
-            <h4>Margogne Louis</h4>
-            <span>Développeur</span>
-          </article>
-          <article class="developpeur-card">
-            <div class="developpeur-photo">
-              <img src="../assets/dev4.png" alt="Photo du développeur 4">
-            </div>
-            <h4>Rousseau Mathéo</h4>
-            <span>Développeur</span>
-          </article>
         </div>
-      </div>
     </section>
 
     <section class="valeur">
@@ -342,12 +347,12 @@
                 </div>
             </div>
             <div class="mentions-legales">
-                <p>© 2026 Au bon accueil — Tous droits réservés | <a href="mentionsLegales.html">Mentions légales &amp; Politique de confidentialité</a></p>
+                <p>© 2026 Au bon accueil — Tous droits réservés | <a href="mentionsLegales.html">Mentions légales &amp;
+                        Politique de confidentialité</a></p>
             </div>
         </div>
     </footer>
     <script src="../js/translate.js"></script>
-
 </body>
 
 </html>
