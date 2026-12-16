@@ -1,0 +1,73 @@
+.page-mentions {
+    width: 90%;
+    max-width: 1000px;
+    margin: 3rem auto;
+}
+
+.mentions-contenu {
+    padding: 2rem;
+    background-color: #fff;
+    border-top: 5px solid var(--couleur-vert);
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.mentions-contenu h1,
+.mentions-contenu h2 {
+    color: var(--couleur-vert);
+    font-family: Georgia, "Times New Roman", serif;
+}
+
+.mentions-contenu h1 {
+    margin-bottom: 1.5rem;
+}
+
+.mentions-contenu section {
+    margin-top: 1.75rem;
+}
+
+.mentions-contenu h2 {
+    margin-bottom: 0.5rem;
+    font-size: 1.25rem;
+}
+
+.mentions-contenu p,
+.mentions-contenu li {
+    margin-bottom: 0.65rem;
+}
+
+.mentions-contenu ul {
+    padding-left: 1.5rem;
+}
+
+.mentions-contenu a {
+    color: #267c2e;
+}
+
+.mentions-avertissement {
+    padding: 1rem;
+    background-color: #f3f8d8;
+    border-left: 4px solid var(--couleur-vert);
+}
+
+.mentions-date {
+    margin-top: 2rem;
+    color: #666;
+    font-size: 0.9rem;
+    font-style: italic;
+}
+
+.mentions-legales a {
+    color: var(--couleur-jaune);
+}
+
+@media screen and (max-width: 480px) {
+    .page-mentions {
+        width: 92%;
+        margin: 2rem auto;
+    }
+
+    .mentions-contenu {
+        padding: 1.25rem;
+    }
+}

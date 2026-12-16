@@ -894,6 +894,10 @@ button{
     color: var(--couleur-jaune);
 }
 
+.mentions-legales a {
+    color: var(--couleur-jaune);
+}
+
 /* Responsive */
 
 @media screen and (max-width: 750px) {
