@@ -435,3 +435,7 @@ main {
   font-size: 0.88rem;
   color: var(--couleur-jaune);
 }
+
+.mentions-legales a {
+  color: var(--couleur-jaune);
+}
